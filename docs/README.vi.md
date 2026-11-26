@@ -13,6 +13,7 @@ Quản lý bởi [HSKBoost](https://hskboost.com/vi/).
 | [yct-vocabulary.csv](../vocabulary/yct-vocabulary.csv) | CSV | Từ vựng có thể nhập trực tiếp vào Excel và Anki. |
 | [yct-all.json](../vocabulary/yct-all.json) | JSON | Dữ liệu từ vựng có cấu trúc dành cho nhà phát triển. |
 | [overview.md](../syllabus/overview.md) | Markdown | Tóm tắt cấp độ, cấu trúc đề, thời lượng và cách chấm điểm. |
+| [common-topics.md](../topics/common-topics.md) | Markdown | Chủ đề trường học và đời sống hằng ngày kèm từ khóa tiếng Trung theo cấp độ YCT. |
 | [2026-2027-schedule.md](../exam-dates/2026-2027-schedule.md) | Markdown | Ngày thi và hình thức thi đã được xác nhận. |
 | [yct-2026-2027.ics](../exam-dates/yct-2026-2027.ics) | iCalendar | Sự kiện cả ngày để nhập vào lịch. |
 

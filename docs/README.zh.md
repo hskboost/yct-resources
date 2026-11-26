@@ -13,6 +13,7 @@
 | [yct-vocabulary.csv](../vocabulary/yct-vocabulary.csv) | CSV | 词汇表可直接导入 Excel 和 Anki 卡片。 |
 | [yct-all.json](../vocabulary/yct-all.json) | JSON | 面向开发者的机器可读词汇数据。 |
 | [overview.md](../syllabus/overview.md) | Markdown | 按级别速查题型、题量、时长和评分。 |
+| [common-topics.md](../topics/common-topics.md) | Markdown | 按 YCT 级别整理的校园与日常话题及中文关键词。 |
 | [2026-2027-schedule.md](../exam-dates/2026-2027-schedule.md) | Markdown | 已确认的考试日期和考试形式。 |
 | [yct-2026-2027.ics](../exam-dates/yct-2026-2027.ics) | iCalendar | 可导入日历的全天事件。 |
 

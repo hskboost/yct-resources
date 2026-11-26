@@ -13,6 +13,7 @@
 | [yct-vocabulary.csv](../vocabulary/yct-vocabulary.csv) | CSV | Excel болон Anki-д шууд импортлох үгийн сан. |
 | [yct-all.json](../vocabulary/yct-all.json) | JSON | Хөгжүүлэгчдэд зориулсан машинаар унших үгийн сан. |
 | [overview.md](../syllabus/overview.md) | Markdown | Түвшин, даалгаврын бүтэц, үргэлжлэх хугацаа, үнэлгээний тойм. |
+| [common-topics.md](../topics/common-topics.md) | Markdown | YCT-ийн түвшин бүрийн сургуулийн болон өдөр тутмын сэдэв, хятад түлхүүр үгс. |
 | [2026-2027-schedule.md](../exam-dates/2026-2027-schedule.md) | Markdown | Баталгаажсан шалгалтын огноо ба хэлбэр. |
 | [yct-2026-2027.ics](../exam-dates/yct-2026-2027.ics) | iCalendar | Хуанлид импортлох бүтэн өдрийн үйл явдал. |
 

@@ -13,6 +13,7 @@ Mantenido por [HSKBoost](https://hskboost.com/es/).
 | [yct-vocabulary.csv](../vocabulary/yct-vocabulary.csv) | CSV | Vocabulario para importar directamente en Excel y Anki. |
 | [yct-all.json](../vocabulary/yct-all.json) | JSON | Datos de vocabulario legibles por máquina para desarrolladores. |
 | [overview.md](../syllabus/overview.md) | Markdown | Niveles, estructura de las preguntas, duración y puntuación. |
+| [common-topics.md](../topics/common-topics.md) | Markdown | Temas escolares y cotidianos con palabras clave en chino por nivel del YCT. |
 | [2026-2027-schedule.md](../exam-dates/2026-2027-schedule.md) | Markdown | Fechas y modalidades de examen confirmadas. |
 | [yct-2026-2027.ics](../exam-dates/yct-2026-2027.ics) | iCalendar | Eventos de día completo para importar al calendario. |
 

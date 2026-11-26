@@ -13,6 +13,7 @@
 | [yct-vocabulary.csv](../vocabulary/yct-vocabulary.csv) | CSV | ข้อมูลคำศัพท์ที่นำเข้า Excel และ Anki ได้โดยตรง |
 | [yct-all.json](../vocabulary/yct-all.json) | JSON | ข้อมูลคำศัพท์ที่ระบบอ่านได้สำหรับนักพัฒนา |
 | [overview.md](../syllabus/overview.md) | Markdown | สรุประดับ โครงสร้างข้อสอบ ระยะเวลา และการให้คะแนน |
+| [common-topics.md](../topics/common-topics.md) | Markdown | หัวข้อเกี่ยวกับโรงเรียนและชีวิตประจำวัน พร้อมคำสำคัญภาษาจีนแยกตามระดับ YCT |
 | [2026-2027-schedule.md](../exam-dates/2026-2027-schedule.md) | Markdown | วันสอบและรูปแบบการสอบที่ได้รับการยืนยัน |
 | [yct-2026-2027.ics](../exam-dates/yct-2026-2027.ics) | iCalendar | กิจกรรมตลอดวันสำหรับนำเข้าปฏิทิน |
 

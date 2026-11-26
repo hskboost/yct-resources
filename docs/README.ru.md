@@ -13,6 +13,7 @@
 | [yct-vocabulary.csv](../vocabulary/yct-vocabulary.csv) | CSV | Словарь для прямого импорта в Excel и Anki. |
 | [yct-all.json](../vocabulary/yct-all.json) | JSON | Машиночитаемый словарь для разработчиков. |
 | [overview.md](../syllabus/overview.md) | Markdown | Уровни, структура заданий, продолжительность и оценивание. |
+| [common-topics.md](../topics/common-topics.md) | Markdown | Школьные и повседневные темы с китайскими ключевыми словами по уровням YCT. |
 | [2026-2027-schedule.md](../exam-dates/2026-2027-schedule.md) | Markdown | Подтверждённые даты и форматы экзамена. |
 | [yct-2026-2027.ics](../exam-dates/yct-2026-2027.ics) | iCalendar | События на весь день для импорта в календарь. |
 
