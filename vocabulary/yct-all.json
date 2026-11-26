@@ -1,0 +1,4981 @@
+{
+  "meta": {
+    "exam": "YCT",
+    "version": "2026",
+    "total_count": 621,
+    "source": "HSKBoost",
+    "website": "https://hskboost.com/en/",
+    "license": "CC-BY-4.0",
+    "updated_at": "2026-11-26"
+  },
+  "items": [
+    {
+      "hanzi": "爱",
+      "pinyin": "ài",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "to love",
+      "url": "https://hskboost.com/en/vocabulary/ai4-7231/"
+    },
+    {
+      "hanzi": "八",
+      "pinyin": "bā",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "eight",
+      "url": "https://hskboost.com/en/vocabulary/ba1-516b/"
+    },
+    {
+      "hanzi": "爸爸",
+      "pinyin": "bàba",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "father",
+      "url": "https://hskboost.com/en/vocabulary/ba4-ba5/"
+    },
+    {
+      "hanzi": "鼻子",
+      "pinyin": "bízi",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "nose",
+      "url": "https://hskboost.com/en/vocabulary/bi2-zi5/"
+    },
+    {
+      "hanzi": "不",
+      "pinyin": "bù",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "not; no",
+      "url": "https://hskboost.com/en/vocabulary/bu4-4e0d/"
+    },
+    {
+      "hanzi": "长",
+      "pinyin": "cháng",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "long",
+      "url": "https://hskboost.com/en/vocabulary/chang2-957f/"
+    },
+    {
+      "hanzi": "吃",
+      "pinyin": "chī",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "to eat",
+      "url": "https://hskboost.com/en/vocabulary/chi1/"
+    },
+    {
+      "hanzi": "大",
+      "pinyin": "dà",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "big",
+      "url": "https://hskboost.com/en/vocabulary/da4/"
+    },
+    {
+      "hanzi": "的",
+      "pinyin": "de",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "of",
+      "url": "https://hskboost.com/en/vocabulary/de5-7684/"
+    },
+    {
+      "hanzi": "点",
+      "pinyin": "diǎn",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "o’clock; spot; dot",
+      "url": "https://hskboost.com/en/vocabulary/dian3-70b9/"
+    },
+    {
+      "hanzi": "多",
+      "pinyin": "duō",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "much/many; how [+adjective]",
+      "url": "https://hskboost.com/en/vocabulary/duo1/"
+    },
+    {
+      "hanzi": "耳朵",
+      "pinyin": "ěrduo",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "ears",
+      "url": "https://hskboost.com/en/vocabulary/er3-duo5/"
+    },
+    {
+      "hanzi": "二",
+      "pinyin": "èr",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "two",
+      "url": "https://hskboost.com/en/vocabulary/er4/"
+    },
+    {
+      "hanzi": "高",
+      "pinyin": "gāo",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "high; tall",
+      "url": "https://hskboost.com/en/vocabulary/gao1/"
+    },
+    {
+      "hanzi": "高兴",
+      "pinyin": "gāoxìng",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "pleased; happy",
+      "url": "https://hskboost.com/en/vocabulary/gao1-xing4/"
+    },
+    {
+      "hanzi": "哥哥",
+      "pinyin": "gēge",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "elder brother",
+      "url": "https://hskboost.com/en/vocabulary/ge1-ge5/"
+    },
+    {
+      "hanzi": "个",
+      "pinyin": "gè",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "individual; [general measure word]",
+      "url": "https://hskboost.com/en/vocabulary/ge4-4e2a/"
+    },
+    {
+      "hanzi": "个子",
+      "pinyin": "gèzi",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "height; stature",
+      "url": "https://hskboost.com/en/vocabulary/ge4-zi5/"
+    },
+    {
+      "hanzi": "狗",
+      "pinyin": "gǒu",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "dog",
+      "url": "https://hskboost.com/en/vocabulary/gou3/"
+    },
+    {
+      "hanzi": "好",
+      "pinyin": "hǎo",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "good",
+      "url": "https://hskboost.com/en/vocabulary/hao3/"
+    },
+    {
+      "hanzi": "号",
+      "pinyin": "hào",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "number; day of a month",
+      "url": "https://hskboost.com/en/vocabulary/hao4-53f7/"
+    },
+    {
+      "hanzi": "喝",
+      "pinyin": "hē",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "to drink",
+      "url": "https://hskboost.com/en/vocabulary/he1-559d/"
+    },
+    {
+      "hanzi": "和",
+      "pinyin": "hé",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "and",
+      "url": "https://hskboost.com/en/vocabulary/he2-548c/"
+    },
+    {
+      "hanzi": "很",
+      "pinyin": "hěn",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "very",
+      "url": "https://hskboost.com/en/vocabulary/hen3-5f88/"
+    },
+    {
+      "hanzi": "几",
+      "pinyin": "jǐ",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "how many; how much",
+      "url": "https://hskboost.com/en/vocabulary/ji3-51e0/"
+    },
+    {
+      "hanzi": "家",
+      "pinyin": "jiā",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "family; home",
+      "url": "https://hskboost.com/en/vocabulary/jia1-5bb6/"
+    },
+    {
+      "hanzi": "叫",
+      "pinyin": "jiào",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "to call; to be named",
+      "url": "https://hskboost.com/en/vocabulary/jiao4-53eb/"
+    },
+    {
+      "hanzi": "姐姐",
+      "pinyin": "jiějie",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "elder sister",
+      "url": "https://hskboost.com/en/vocabulary/jie3-jie5/"
+    },
+    {
+      "hanzi": "今天",
+      "pinyin": "jīntiān",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "today",
+      "url": "https://hskboost.com/en/vocabulary/jin1-tian1/"
+    },
+    {
+      "hanzi": "九",
+      "pinyin": "jiǔ",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "nine",
+      "url": "https://hskboost.com/en/vocabulary/jiu3-4e5d/"
+    },
+    {
+      "hanzi": "看",
+      "pinyin": "kàn",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "to see; to read; to watch; to look at",
+      "url": "https://hskboost.com/en/vocabulary/kan4/"
+    },
+    {
+      "hanzi": "口",
+      "pinyin": "kǒu",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "mouth; classifier for people in a family",
+      "url": "https://hskboost.com/en/vocabulary/kou3/"
+    },
+    {
+      "hanzi": "老师",
+      "pinyin": "lǎoshī",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "teacher",
+      "url": "https://hskboost.com/en/vocabulary/lao3-shi1/"
+    },
+    {
+      "hanzi": "六",
+      "pinyin": "liù",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "six",
+      "url": "https://hskboost.com/en/vocabulary/liu4-516d/"
+    },
+    {
+      "hanzi": "妈妈",
+      "pinyin": "māma",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "mother",
+      "url": "https://hskboost.com/en/vocabulary/ma1-ma5/"
+    },
+    {
+      "hanzi": "吗",
+      "pinyin": "ma",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "[makes a yes; no question]",
+      "url": "https://hskboost.com/en/vocabulary/ma5-5417/"
+    },
+    {
+      "hanzi": "猫",
+      "pinyin": "māo",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "cat",
+      "url": "https://hskboost.com/en/vocabulary/mao1/"
+    },
+    {
+      "hanzi": "米饭",
+      "pinyin": "mǐfàn",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "rice [cooked; boiled]",
+      "url": "https://hskboost.com/en/vocabulary/mi3-fan4/"
+    },
+    {
+      "hanzi": "面条",
+      "pinyin": "miàn tiáo",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "noodles",
+      "url": "https://hskboost.com/en/vocabulary/mian4-tiao2/"
+    },
+    {
+      "hanzi": "明天",
+      "pinyin": "míngtiān",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "tomorrow",
+      "url": "https://hskboost.com/en/vocabulary/ming2-tian1/"
+    },
+    {
+      "hanzi": "哪",
+      "pinyin": "nǎ",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "which?",
+      "url": "https://hskboost.com/en/vocabulary/na3/"
+    },
+    {
+      "hanzi": "哪儿",
+      "pinyin": "nǎ er",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "where?",
+      "url": "https://hskboost.com/en/vocabulary/na3-er5/"
+    },
+    {
+      "hanzi": "那",
+      "pinyin": "nà",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "that",
+      "url": "https://hskboost.com/en/vocabulary/na4/"
+    },
+    {
+      "hanzi": "那儿",
+      "pinyin": "nà er",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "there",
+      "url": "https://hskboost.com/en/vocabulary/na4-er5/"
+    },
+    {
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "you",
+      "url": "https://hskboost.com/en/vocabulary/ni3-4f60/"
+    },
+    {
+      "hanzi": "鸟",
+      "pinyin": "niǎo",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "bird",
+      "url": "https://hskboost.com/en/vocabulary/niao3/"
+    },
+    {
+      "hanzi": "牛奶",
+      "pinyin": "niúnǎi",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "milk",
+      "url": "https://hskboost.com/en/vocabulary/niu2-nai3/"
+    },
+    {
+      "hanzi": "苹果",
+      "pinyin": "píngguǒ",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "apple",
+      "url": "https://hskboost.com/en/vocabulary/ping2-guo3/"
+    },
+    {
+      "hanzi": "七",
+      "pinyin": "qī",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "seven",
+      "url": "https://hskboost.com/en/vocabulary/qi1-4e03/"
+    },
+    {
+      "hanzi": "去",
+      "pinyin": "qù",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "to go",
+      "url": "https://hskboost.com/en/vocabulary/qu4/"
+    },
+    {
+      "hanzi": "认识",
+      "pinyin": "rènshi",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "to know [be familiar with]",
+      "url": "https://hskboost.com/en/vocabulary/ren4-shi5/"
+    },
+    {
+      "hanzi": "三",
+      "pinyin": "sān",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "three",
+      "url": "https://hskboost.com/en/vocabulary/san1/"
+    },
+    {
+      "hanzi": "商店",
+      "pinyin": "shāngdiàn",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "shop",
+      "url": "https://hskboost.com/en/vocabulary/shang1-dian4/"
+    },
+    {
+      "hanzi": "谁",
+      "pinyin": "shéi",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "who?",
+      "url": "https://hskboost.com/en/vocabulary/shei2/"
+    },
+    {
+      "hanzi": "什么",
+      "pinyin": "shénme",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "what?",
+      "url": "https://hskboost.com/en/vocabulary/shen2-me5/"
+    },
+    {
+      "hanzi": "十",
+      "pinyin": "shí",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "ten",
+      "url": "https://hskboost.com/en/vocabulary/shi2-5341/"
+    },
+    {
+      "hanzi": "是",
+      "pinyin": "shì",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "to be",
+      "url": "https://hskboost.com/en/vocabulary/shi4-662f/"
+    },
+    {
+      "hanzi": "手",
+      "pinyin": "shǒu",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "hand",
+      "url": "https://hskboost.com/en/vocabulary/shou3-624b/"
+    },
+    {
+      "hanzi": "水",
+      "pinyin": "shuǐ",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "water",
+      "url": "https://hskboost.com/en/vocabulary/shui3/"
+    },
+    {
+      "hanzi": "四",
+      "pinyin": "sì",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "four",
+      "url": "https://hskboost.com/en/vocabulary/si4-56db/"
+    },
+    {
+      "hanzi": "岁",
+      "pinyin": "suì",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "year (of crop harvests)",
+      "url": "https://hskboost.com/en/vocabulary/sui4-5c81/"
+    },
+    {
+      "hanzi": "他",
+      "pinyin": "tā",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "he; him",
+      "url": "https://hskboost.com/en/vocabulary/ta1-4ed6/"
+    },
+    {
+      "hanzi": "她",
+      "pinyin": "tā",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "she; her",
+      "url": "https://hskboost.com/en/vocabulary/ta1-5979/"
+    },
+    {
+      "hanzi": "头发",
+      "pinyin": "tóufa",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "hair",
+      "url": "https://hskboost.com/en/vocabulary/tou2-fa5/"
+    },
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "I; me",
+      "url": "https://hskboost.com/en/vocabulary/wo3/"
+    },
+    {
+      "hanzi": "我们",
+      "pinyin": "wǒmen",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "we; us",
+      "url": "https://hskboost.com/en/vocabulary/wo3-men5/"
+    },
+    {
+      "hanzi": "五",
+      "pinyin": "wǔ",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "five",
+      "url": "https://hskboost.com/en/vocabulary/wu3-4e94/"
+    },
+    {
+      "hanzi": "喜欢",
+      "pinyin": "xǐhuan",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "to like",
+      "url": "https://hskboost.com/en/vocabulary/xi3-huan5/"
+    },
+    {
+      "hanzi": "现在",
+      "pinyin": "xiànzài",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "now",
+      "url": "https://hskboost.com/en/vocabulary/xian4-zai4/"
+    },
+    {
+      "hanzi": "小",
+      "pinyin": "xiǎo",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "small",
+      "url": "https://hskboost.com/en/vocabulary/xiao3/"
+    },
+    {
+      "hanzi": "谢谢",
+      "pinyin": "xièxie",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "thank you",
+      "url": "https://hskboost.com/en/vocabulary/xie4-xie5/"
+    },
+    {
+      "hanzi": "星期",
+      "pinyin": "xīngqī",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "week",
+      "url": "https://hskboost.com/en/vocabulary/xing1-qi1/"
+    },
+    {
+      "hanzi": "学校",
+      "pinyin": "xuéxiào",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "school",
+      "url": "https://hskboost.com/en/vocabulary/xue2-xiao4/"
+    },
+    {
+      "hanzi": "眼睛",
+      "pinyin": "yǎnjing",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "eye",
+      "url": "https://hskboost.com/en/vocabulary/yan3-jing5/"
+    },
+    {
+      "hanzi": "一",
+      "pinyin": "yī",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "one; once; first",
+      "url": "https://hskboost.com/en/vocabulary/yi1-4e00/"
+    },
+    {
+      "hanzi": "有",
+      "pinyin": "yǒu",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "to have",
+      "url": "https://hskboost.com/en/vocabulary/you3/"
+    },
+    {
+      "hanzi": "鱼",
+      "pinyin": "yú",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "fish",
+      "url": "https://hskboost.com/en/vocabulary/yu2-9c7c/"
+    },
+    {
+      "hanzi": "月",
+      "pinyin": "yuè",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "month; moon",
+      "url": "https://hskboost.com/en/vocabulary/yue4-6708/"
+    },
+    {
+      "hanzi": "在",
+      "pinyin": "zài",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "in; at; on",
+      "url": "https://hskboost.com/en/vocabulary/zai4-5728/"
+    },
+    {
+      "hanzi": "再见",
+      "pinyin": "zàijiàn",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "goodbye",
+      "url": "https://hskboost.com/en/vocabulary/zai4-jian4/"
+    },
+    {
+      "hanzi": "这",
+      "pinyin": "zhè",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "this",
+      "url": "https://hskboost.com/en/vocabulary/zhe4/"
+    },
+    {
+      "hanzi": "这儿",
+      "pinyin": "zhè er",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "here",
+      "url": "https://hskboost.com/en/vocabulary/zhe4-er5/"
+    },
+    {
+      "hanzi": "中国人",
+      "pinyin": "zhōng guó rén",
+      "level": "1",
+      "pos": "",
+      "meaning_en": "Chinese [person]",
+      "url": "https://hskboost.com/en/vocabulary/zhong1-guo2-ren2/"
+    },
+    {
+      "hanzi": "包子",
+      "pinyin": "bāozi",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "bao zi [steamed stuffed bun]",
+      "url": "https://hskboost.com/en/vocabulary/bao1-zi5/"
+    },
+    {
+      "hanzi": "北京",
+      "pinyin": "běi jīng",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "Beijing",
+      "url": "https://hskboost.com/en/vocabulary/bei3-jing1/"
+    },
+    {
+      "hanzi": "比",
+      "pinyin": "bǐ",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "to compare",
+      "url": "https://hskboost.com/en/vocabulary/bi3-6bd4/"
+    },
+    {
+      "hanzi": "不客气",
+      "pinyin": "bú kèqi",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "you're welcome; impolite",
+      "url": "https://hskboost.com/en/vocabulary/bu2-ke4-qi5/"
+    },
+    {
+      "hanzi": "茶",
+      "pinyin": "chá",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "tea",
+      "url": "https://hskboost.com/en/vocabulary/cha2-8336/"
+    },
+    {
+      "hanzi": "打电话",
+      "pinyin": "dǎ diànhuà",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "to make a telephone call",
+      "url": "https://hskboost.com/en/vocabulary/da3-dian4-hua4/"
+    },
+    {
+      "hanzi": "弟弟",
+      "pinyin": "dìdi",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "younger brother",
+      "url": "https://hskboost.com/en/vocabulary/di4-di5/"
+    },
+    {
+      "hanzi": "电视",
+      "pinyin": "diànshì",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "TV",
+      "url": "https://hskboost.com/en/vocabulary/dian4-shi4/"
+    },
+    {
+      "hanzi": "对不起",
+      "pinyin": "duìbuqǐ",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "sorry",
+      "url": "https://hskboost.com/en/vocabulary/dui4-bu5-qi3/"
+    },
+    {
+      "hanzi": "多少",
+      "pinyin": "duōshao",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "how much/many?",
+      "url": "https://hskboost.com/en/vocabulary/duo1-shao5/"
+    },
+    {
+      "hanzi": "房间",
+      "pinyin": "fángjiān",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "room",
+      "url": "https://hskboost.com/en/vocabulary/fang2-jian1/"
+    },
+    {
+      "hanzi": "分钟",
+      "pinyin": "fēnzhōng",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "minute",
+      "url": "https://hskboost.com/en/vocabulary/fen1-zhong1/"
+    },
+    {
+      "hanzi": "汉语",
+      "pinyin": "Hànyǔ",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "Standard Chinese language",
+      "url": "https://hskboost.com/en/vocabulary/han4-yu3/"
+    },
+    {
+      "hanzi": "好吃",
+      "pinyin": "hǎochī",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "delicious",
+      "url": "https://hskboost.com/en/vocabulary/hao3-chi1/"
+    },
+    {
+      "hanzi": "红",
+      "pinyin": "hóng",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "red",
+      "url": "https://hskboost.com/en/vocabulary/hong2/"
+    },
+    {
+      "hanzi": "画",
+      "pinyin": "huà",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "to draw; paint (pictures)",
+      "url": "https://hskboost.com/en/vocabulary/hua4-753b/"
+    },
+    {
+      "hanzi": "黄",
+      "pinyin": "huáng",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "yellow",
+      "url": "https://hskboost.com/en/vocabulary/huang2/"
+    },
+    {
+      "hanzi": "会",
+      "pinyin": "huì",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "to know how to; can; meeting",
+      "url": "https://hskboost.com/en/vocabulary/hui4-4f1a/"
+    },
+    {
+      "hanzi": "脚",
+      "pinyin": "jiǎo",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "foot",
+      "url": "https://hskboost.com/en/vocabulary/jiao3-811a/"
+    },
+    {
+      "hanzi": "觉得",
+      "pinyin": "juéde",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "to think; feel",
+      "url": "https://hskboost.com/en/vocabulary/jue2-de5/"
+    },
+    {
+      "hanzi": "可以",
+      "pinyin": "kěyǐ",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "can; may",
+      "url": "https://hskboost.com/en/vocabulary/ke3-yi3/"
+    },
+    {
+      "hanzi": "块",
+      "pinyin": "kuài",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "lump; piece",
+      "url": "https://hskboost.com/en/vocabulary/kuai4-5757/"
+    },
+    {
+      "hanzi": "来",
+      "pinyin": "lái",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "to come",
+      "url": "https://hskboost.com/en/vocabulary/lai2/"
+    },
+    {
+      "hanzi": "了",
+      "pinyin": "le",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "[makes an exclamation]",
+      "url": "https://hskboost.com/en/vocabulary/le5/"
+    },
+    {
+      "hanzi": "冷",
+      "pinyin": "lěng",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "cold",
+      "url": "https://hskboost.com/en/vocabulary/leng3/"
+    },
+    {
+      "hanzi": "里面",
+      "pinyin": "lǐmiàn",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "inside",
+      "url": "https://hskboost.com/en/vocabulary/li3-mian4/"
+    },
+    {
+      "hanzi": "两",
+      "pinyin": "liǎng",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "two (of something)",
+      "url": "https://hskboost.com/en/vocabulary/liang3-4e24/"
+    },
+    {
+      "hanzi": "零",
+      "pinyin": "líng",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "zero",
+      "url": "https://hskboost.com/en/vocabulary/ling2-96f6/"
+    },
+    {
+      "hanzi": "绿",
+      "pinyin": "lǜ",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "green",
+      "url": "https://hskboost.com/en/vocabulary/lv4-7eff/"
+    },
+    {
+      "hanzi": "买",
+      "pinyin": "mǎi",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "buy",
+      "url": "https://hskboost.com/en/vocabulary/mai3/"
+    },
+    {
+      "hanzi": "没关系",
+      "pinyin": "méi guānxi",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "no problem",
+      "url": "https://hskboost.com/en/vocabulary/mei2-guan1-xi5/"
+    },
+    {
+      "hanzi": "没有",
+      "pinyin": "méiyǒu",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "don't have",
+      "url": "https://hskboost.com/en/vocabulary/mei2-you3/"
+    },
+    {
+      "hanzi": "妹妹",
+      "pinyin": "mèimei",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "younger sister",
+      "url": "https://hskboost.com/en/vocabulary/mei4-mei5/"
+    },
+    {
+      "hanzi": "名字",
+      "pinyin": "míngzi",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "given name",
+      "url": "https://hskboost.com/en/vocabulary/ming2-zi5/"
+    },
+    {
+      "hanzi": "呢",
+      "pinyin": "ne",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "[returns; forwards a question]",
+      "url": "https://hskboost.com/en/vocabulary/ne5/"
+    },
+    {
+      "hanzi": "年",
+      "pinyin": "nián",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "year",
+      "url": "https://hskboost.com/en/vocabulary/nian2-5e74/"
+    },
+    {
+      "hanzi": "朋友",
+      "pinyin": "péngyou",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "friend",
+      "url": "https://hskboost.com/en/vocabulary/peng2-you5/"
+    },
+    {
+      "hanzi": "漂亮",
+      "pinyin": "piàoliang",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "beautiful",
+      "url": "https://hskboost.com/en/vocabulary/piao4-liang5/"
+    },
+    {
+      "hanzi": "起床",
+      "pinyin": "qǐchuáng",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "get up (out of bed)",
+      "url": "https://hskboost.com/en/vocabulary/qi3-chuang2/"
+    },
+    {
+      "hanzi": "铅笔",
+      "pinyin": "qiānbǐ",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "pencil",
+      "url": "https://hskboost.com/en/vocabulary/qian1-bi3/"
+    },
+    {
+      "hanzi": "钱",
+      "pinyin": "qián",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "money",
+      "url": "https://hskboost.com/en/vocabulary/qian2-94b1/"
+    },
+    {
+      "hanzi": "请",
+      "pinyin": "qǐng",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "to invite; please",
+      "url": "https://hskboost.com/en/vocabulary/qing3/"
+    },
+    {
+      "hanzi": "热",
+      "pinyin": "rè",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "hot",
+      "url": "https://hskboost.com/en/vocabulary/re4/"
+    },
+    {
+      "hanzi": "上边",
+      "pinyin": "shàng bian",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "top side",
+      "url": "https://hskboost.com/en/vocabulary/shang4-bian5/"
+    },
+    {
+      "hanzi": "书包",
+      "pinyin": "shūbāo",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "school bag",
+      "url": "https://hskboost.com/en/vocabulary/shu1-bao1/"
+    },
+    {
+      "hanzi": "睡觉",
+      "pinyin": "shuìjiào",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "to go to bed; to sleep",
+      "url": "https://hskboost.com/en/vocabulary/shui4-jiao4/"
+    },
+    {
+      "hanzi": "说话",
+      "pinyin": "shuōhuà",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "speak",
+      "url": "https://hskboost.com/en/vocabulary/shuo1-hua4/"
+    },
+    {
+      "hanzi": "天气",
+      "pinyin": "tiānqì",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "weather",
+      "url": "https://hskboost.com/en/vocabulary/tian1-qi4/"
+    },
+    {
+      "hanzi": "同学",
+      "pinyin": "tóngxué",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "schoolmate; classmate",
+      "url": "https://hskboost.com/en/vocabulary/tong2-xue2/"
+    },
+    {
+      "hanzi": "玩",
+      "pinyin": "wán",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "to play",
+      "url": "https://hskboost.com/en/vocabulary/wan2-73a9/"
+    },
+    {
+      "hanzi": "晚上",
+      "pinyin": "wǎnshang",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "evening",
+      "url": "https://hskboost.com/en/vocabulary/wan3-shang5/"
+    },
+    {
+      "hanzi": "香蕉",
+      "pinyin": "xiāngjiāo",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "banana",
+      "url": "https://hskboost.com/en/vocabulary/xiang1-jiao1/"
+    },
+    {
+      "hanzi": "熊猫",
+      "pinyin": "xióng māo",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "panda",
+      "url": "https://hskboost.com/en/vocabulary/xiong2-mao1/"
+    },
+    {
+      "hanzi": "学生",
+      "pinyin": "xué sheng",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "student",
+      "url": "https://hskboost.com/en/vocabulary/xue2-sheng5/"
+    },
+    {
+      "hanzi": "学习",
+      "pinyin": "xuéxí",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "to learn; to study",
+      "url": "https://hskboost.com/en/vocabulary/xue2-xi2/"
+    },
+    {
+      "hanzi": "颜色",
+      "pinyin": "yánsè",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "colour",
+      "url": "https://hskboost.com/en/vocabulary/yan2-se4/"
+    },
+    {
+      "hanzi": "要",
+      "pinyin": "yào",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "want; be going to; ask for; demand",
+      "url": "https://hskboost.com/en/vocabulary/yao4-8981/"
+    },
+    {
+      "hanzi": "也",
+      "pinyin": "yě",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "too; also",
+      "url": "https://hskboost.com/en/vocabulary/ye3-4e5f/"
+    },
+    {
+      "hanzi": "医生",
+      "pinyin": "yīshēng",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "doctor",
+      "url": "https://hskboost.com/en/vocabulary/yi1-sheng1/"
+    },
+    {
+      "hanzi": "医院",
+      "pinyin": "yīyuàn",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "hospital",
+      "url": "https://hskboost.com/en/vocabulary/yi1-yuan4/"
+    },
+    {
+      "hanzi": "椅子",
+      "pinyin": "yǐzi",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "chair",
+      "url": "https://hskboost.com/en/vocabulary/yi3-zi5/"
+    },
+    {
+      "hanzi": "早上",
+      "pinyin": "zǎoshang",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "early morning",
+      "url": "https://hskboost.com/en/vocabulary/zao3-shang5/"
+    },
+    {
+      "hanzi": "怎么",
+      "pinyin": "zěnme",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "how?",
+      "url": "https://hskboost.com/en/vocabulary/zen3-me5/"
+    },
+    {
+      "hanzi": "怎么样",
+      "pinyin": "zěnmeyàng",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "how about it",
+      "url": "https://hskboost.com/en/vocabulary/zen3-me5-yang4/"
+    },
+    {
+      "hanzi": "真",
+      "pinyin": "zhēn",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "real; so (+adjective)",
+      "url": "https://hskboost.com/en/vocabulary/zhen1-771f/"
+    },
+    {
+      "hanzi": "只",
+      "pinyin": "zhī",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "[measure word for animals]",
+      "url": "https://hskboost.com/en/vocabulary/zhi1-53ea/"
+    },
+    {
+      "hanzi": "桌子",
+      "pinyin": "zhuōzi",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "table",
+      "url": "https://hskboost.com/en/vocabulary/zhuo1-zi5/"
+    },
+    {
+      "hanzi": "昨天",
+      "pinyin": "zuótiān",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "yesterday",
+      "url": "https://hskboost.com/en/vocabulary/zuo2-tian1/"
+    },
+    {
+      "hanzi": "做",
+      "pinyin": "zuò",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "to do; to be; become (an occupation)",
+      "url": "https://hskboost.com/en/vocabulary/zuo4-505a/"
+    },
+    {
+      "hanzi": "坐",
+      "pinyin": "zuò",
+      "level": "2",
+      "pos": "",
+      "meaning_en": "to sit",
+      "url": "https://hskboost.com/en/vocabulary/zuo4-5750/"
+    },
+    {
+      "hanzi": "八",
+      "pinyin": "bā",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "eight",
+      "url": "https://hskboost.com/en/vocabulary/ba1-516b/"
+    },
+    {
+      "hanzi": "把",
+      "pinyin": "bǎ",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "grasp; [measure word for knives]",
+      "url": "https://hskboost.com/en/vocabulary/ba3/"
+    },
+    {
+      "hanzi": "吧",
+      "pinyin": "ba",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "[makes a suggestion, eg. \"Let's …\")]",
+      "url": "https://hskboost.com/en/vocabulary/ba5/"
+    },
+    {
+      "hanzi": "白",
+      "pinyin": "bái",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "white",
+      "url": "https://hskboost.com/en/vocabulary/bai2/"
+    },
+    {
+      "hanzi": "百",
+      "pinyin": "bǎi",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "hundred",
+      "url": "https://hskboost.com/en/vocabulary/bai3-767e/"
+    },
+    {
+      "hanzi": "半",
+      "pinyin": "bàn",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "half",
+      "url": "https://hskboost.com/en/vocabulary/ban4-534a/"
+    },
+    {
+      "hanzi": "帮助",
+      "pinyin": "bāngzhù",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "to help",
+      "url": "https://hskboost.com/en/vocabulary/bang1-zhu4/"
+    },
+    {
+      "hanzi": "饱",
+      "pinyin": "bǎo",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "full up; eaten to one’s satisfaction",
+      "url": "https://hskboost.com/en/vocabulary/bao3-9971/"
+    },
+    {
+      "hanzi": "杯子",
+      "pinyin": "bēizi",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "cup; glass; mug",
+      "url": "https://hskboost.com/en/vocabulary/bei1-zi5/"
+    },
+    {
+      "hanzi": "本",
+      "pinyin": "běn",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "root; [measure word for books]",
+      "url": "https://hskboost.com/en/vocabulary/ben3-672c/"
+    },
+    {
+      "hanzi": "别",
+      "pinyin": "bié",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "separate",
+      "url": "https://hskboost.com/en/vocabulary/bie2-522b/"
+    },
+    {
+      "hanzi": "不客气",
+      "pinyin": "bú kèqi",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "you're welcome; impolite",
+      "url": "https://hskboost.com/en/vocabulary/bu2-ke4-qi5/"
+    },
+    {
+      "hanzi": "菜",
+      "pinyin": "cài",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "vegetable",
+      "url": "https://hskboost.com/en/vocabulary/cai4/"
+    },
+    {
+      "hanzi": "唱歌",
+      "pinyin": "chàng gē",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "to sing; singing",
+      "url": "https://hskboost.com/en/vocabulary/chang4-ge1/"
+    },
+    {
+      "hanzi": "车站",
+      "pinyin": "chēzhàn",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "station; stop [public transport]",
+      "url": "https://hskboost.com/en/vocabulary/che1-zhan4/"
+    },
+    {
+      "hanzi": "迟到",
+      "pinyin": "chídào",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "arrive late",
+      "url": "https://hskboost.com/en/vocabulary/chi2-dao4/"
+    },
+    {
+      "hanzi": "出",
+      "pinyin": "chū",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "to go out",
+      "url": "https://hskboost.com/en/vocabulary/chu1-51fa/"
+    },
+    {
+      "hanzi": "穿",
+      "pinyin": "chuān",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "to wear; to put on",
+      "url": "https://hskboost.com/en/vocabulary/chuan1/"
+    },
+    {
+      "hanzi": "次",
+      "pinyin": "cì",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "time",
+      "url": "https://hskboost.com/en/vocabulary/ci4-6b21/"
+    },
+    {
+      "hanzi": "打篮球",
+      "pinyin": "dǎ lán qiú",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "play basketball",
+      "url": "https://hskboost.com/en/vocabulary/da3-lan2-qiu2/"
+    },
+    {
+      "hanzi": "蛋糕",
+      "pinyin": "dàngāo",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "cake",
+      "url": "https://hskboost.com/en/vocabulary/dan4-gao1/"
+    },
+    {
+      "hanzi": "但是",
+      "pinyin": "dànshì",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "but",
+      "url": "https://hskboost.com/en/vocabulary/dan4-shi4/"
+    },
+    {
+      "hanzi": "当然",
+      "pinyin": "dāngrán",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "of course",
+      "url": "https://hskboost.com/en/vocabulary/dang1-ran2/"
+    },
+    {
+      "hanzi": "得",
+      "pinyin": "dé",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "gain; obtain",
+      "url": "https://hskboost.com/en/vocabulary/de2/"
+    },
+    {
+      "hanzi": "第一",
+      "pinyin": "dì yī",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "firstly",
+      "url": "https://hskboost.com/en/vocabulary/di4-yi1/"
+    },
+    {
+      "hanzi": "电脑",
+      "pinyin": "diànnǎo",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "computer",
+      "url": "https://hskboost.com/en/vocabulary/dian4-nao3/"
+    },
+    {
+      "hanzi": "电影",
+      "pinyin": "diànyǐng",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "film; movie",
+      "url": "https://hskboost.com/en/vocabulary/dian4-ying3/"
+    },
+    {
+      "hanzi": "丢",
+      "pinyin": "diū",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "lose",
+      "url": "https://hskboost.com/en/vocabulary/diu1/"
+    },
+    {
+      "hanzi": "东西",
+      "pinyin": "dōngxi",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "thing",
+      "url": "https://hskboost.com/en/vocabulary/dong1-xi5/"
+    },
+    {
+      "hanzi": "懂",
+      "pinyin": "dǒng",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "to understand",
+      "url": "https://hskboost.com/en/vocabulary/dong3/"
+    },
+    {
+      "hanzi": "动物园",
+      "pinyin": "dòngwùyuán",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "zoo",
+      "url": "https://hskboost.com/en/vocabulary/dong4-wu4-yuan2/"
+    },
+    {
+      "hanzi": "都",
+      "pinyin": "dōu",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "both; all",
+      "url": "https://hskboost.com/en/vocabulary/dou1-90fd/"
+    },
+    {
+      "hanzi": "读",
+      "pinyin": "dú",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "read aloud",
+      "url": "https://hskboost.com/en/vocabulary/du2-8bfb/"
+    },
+    {
+      "hanzi": "对",
+      "pinyin": "duì",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "correct; right",
+      "url": "https://hskboost.com/en/vocabulary/dui4-5bf9/"
+    },
+    {
+      "hanzi": "饿",
+      "pinyin": "è",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "hungry",
+      "url": "https://hskboost.com/en/vocabulary/e4-997f/"
+    },
+    {
+      "hanzi": "飞机",
+      "pinyin": "fēijī",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "plane",
+      "url": "https://hskboost.com/en/vocabulary/fei1-ji1/"
+    },
+    {
+      "hanzi": "感冒",
+      "pinyin": "gǎnmào",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "to catch a cold",
+      "url": "https://hskboost.com/en/vocabulary/gan3-mao4/"
+    },
+    {
+      "hanzi": "给",
+      "pinyin": "gěi",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "to give",
+      "url": "https://hskboost.com/en/vocabulary/gei3/"
+    },
+    {
+      "hanzi": "公共汽车",
+      "pinyin": "gōng gòng qì chē",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "bus",
+      "url": "https://hskboost.com/en/vocabulary/gong1-gong4-qi4-che1/"
+    },
+    {
+      "hanzi": "刮风",
+      "pinyin": "guā fēng",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "windy",
+      "url": "https://hskboost.com/en/vocabulary/gua1-feng1/"
+    },
+    {
+      "hanzi": "关",
+      "pinyin": "guān",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "to close",
+      "url": "https://hskboost.com/en/vocabulary/guan1-5173/"
+    },
+    {
+      "hanzi": "果汁",
+      "pinyin": "guǒzhī",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "fruit juice",
+      "url": "https://hskboost.com/en/vocabulary/guo3-zhi1/"
+    },
+    {
+      "hanzi": "过",
+      "pinyin": "guò",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "to celebrate (a birthday)",
+      "url": "https://hskboost.com/en/vocabulary/guo4/"
+    },
+    {
+      "hanzi": "还",
+      "pinyin": "hái",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "even",
+      "url": "https://hskboost.com/en/vocabulary/hai2/"
+    },
+    {
+      "hanzi": "黑",
+      "pinyin": "hēi",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "black",
+      "url": "https://hskboost.com/en/vocabulary/hei1-9ed1/"
+    },
+    {
+      "hanzi": "猴子",
+      "pinyin": "hóuzi",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "monkey",
+      "url": "https://hskboost.com/en/vocabulary/hou2-zi5/"
+    },
+    {
+      "hanzi": "后",
+      "pinyin": "hòu",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "behind",
+      "url": "https://hskboost.com/en/vocabulary/hou4-540e/"
+    },
+    {
+      "hanzi": "坏",
+      "pinyin": "huài",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "bad",
+      "url": "https://hskboost.com/en/vocabulary/huai4/"
+    },
+    {
+      "hanzi": "欢迎",
+      "pinyin": "huānyíng",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "to welcome",
+      "url": "https://hskboost.com/en/vocabulary/huan1-ying2/"
+    },
+    {
+      "hanzi": "回",
+      "pinyin": "huí",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "to return",
+      "url": "https://hskboost.com/en/vocabulary/hui2/"
+    },
+    {
+      "hanzi": "鸡蛋",
+      "pinyin": "jīdàn",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "(chicken) egg",
+      "url": "https://hskboost.com/en/vocabulary/ji1-dan4/"
+    },
+    {
+      "hanzi": "件",
+      "pinyin": "jiàn",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "item; piece (measure word)",
+      "url": "https://hskboost.com/en/vocabulary/jian4-4ef6/"
+    },
+    {
+      "hanzi": "饺子",
+      "pinyin": "jiǎozi",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "dumpling",
+      "url": "https://hskboost.com/en/vocabulary/jiao3-zi5/"
+    },
+    {
+      "hanzi": "教室",
+      "pinyin": "jiàoshì",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "classroom",
+      "url": "https://hskboost.com/en/vocabulary/jiao4-shi4/"
+    },
+    {
+      "hanzi": "近",
+      "pinyin": "jìn",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "near; close by",
+      "url": "https://hskboost.com/en/vocabulary/jin4-8fd1/"
+    },
+    {
+      "hanzi": "进",
+      "pinyin": "jìn",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "to enter",
+      "url": "https://hskboost.com/en/vocabulary/jin4-8fdb/"
+    },
+    {
+      "hanzi": "就",
+      "pinyin": "jiù",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "simply",
+      "url": "https://hskboost.com/en/vocabulary/jiu4-5c31/"
+    },
+    {
+      "hanzi": "开",
+      "pinyin": "kāi",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "to switch on; open",
+      "url": "https://hskboost.com/en/vocabulary/kai1/"
+    },
+    {
+      "hanzi": "可爱",
+      "pinyin": "kě’ài",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "lovely; loveable",
+      "url": "https://hskboost.com/en/vocabulary/ke3-ai4/"
+    },
+    {
+      "hanzi": "课",
+      "pinyin": "kè",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "lesson",
+      "url": "https://hskboost.com/en/vocabulary/ke4-8bfe/"
+    },
+    {
+      "hanzi": "哭",
+      "pinyin": "kū",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "cry",
+      "url": "https://hskboost.com/en/vocabulary/ku1/"
+    },
+    {
+      "hanzi": "裤子",
+      "pinyin": "kùzi",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "trousers",
+      "url": "https://hskboost.com/en/vocabulary/ku4-zi5/"
+    },
+    {
+      "hanzi": "快",
+      "pinyin": "kuài",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "fast; quick",
+      "url": "https://hskboost.com/en/vocabulary/kuai4-5feb/"
+    },
+    {
+      "hanzi": "快乐",
+      "pinyin": "kuàilè",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "happy",
+      "url": "https://hskboost.com/en/vocabulary/kuai4-le4/"
+    },
+    {
+      "hanzi": "蓝",
+      "pinyin": "lán",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "blue",
+      "url": "https://hskboost.com/en/vocabulary/lan2-84dd/"
+    },
+    {
+      "hanzi": "老虎",
+      "pinyin": "lǎohǔ",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "tiger",
+      "url": "https://hskboost.com/en/vocabulary/lao3-hu3/"
+    },
+    {
+      "hanzi": "累",
+      "pinyin": "lèi",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "tired",
+      "url": "https://hskboost.com/en/vocabulary/lei4-7d2f/"
+    },
+    {
+      "hanzi": "礼物",
+      "pinyin": "lǐwù",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "gift; present",
+      "url": "https://hskboost.com/en/vocabulary/li3-wu4/"
+    },
+    {
+      "hanzi": "卖",
+      "pinyin": "mài",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "to sell",
+      "url": "https://hskboost.com/en/vocabulary/mai4-5356/"
+    },
+    {
+      "hanzi": "慢",
+      "pinyin": "màn",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "slow",
+      "url": "https://hskboost.com/en/vocabulary/man4-6162/"
+    },
+    {
+      "hanzi": "忙",
+      "pinyin": "máng",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "busy",
+      "url": "https://hskboost.com/en/vocabulary/mang2/"
+    },
+    {
+      "hanzi": "玫瑰花",
+      "pinyin": "méi gui huā",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "rose",
+      "url": "https://hskboost.com/en/vocabulary/mei2-gui5-hua1/"
+    },
+    {
+      "hanzi": "每",
+      "pinyin": "měi",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "every; each",
+      "url": "https://hskboost.com/en/vocabulary/mei3-6bcf/"
+    },
+    {
+      "hanzi": "面包",
+      "pinyin": "miànbāo",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "bread",
+      "url": "https://hskboost.com/en/vocabulary/mian4-bao1/"
+    },
+    {
+      "hanzi": "拿",
+      "pinyin": "ná",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "to take",
+      "url": "https://hskboost.com/en/vocabulary/na2/"
+    },
+    {
+      "hanzi": "奶奶",
+      "pinyin": "nǎinai",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "grandmother [father's mother]",
+      "url": "https://hskboost.com/en/vocabulary/nai3-nai5/"
+    },
+    {
+      "hanzi": "男",
+      "pinyin": "nán",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "male",
+      "url": "https://hskboost.com/en/vocabulary/nan2-7537/"
+    },
+    {
+      "hanzi": "难",
+      "pinyin": "nán",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "hard; difficult",
+      "url": "https://hskboost.com/en/vocabulary/nan2-96be/"
+    },
+    {
+      "hanzi": "能",
+      "pinyin": "néng",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "to be able to; can",
+      "url": "https://hskboost.com/en/vocabulary/neng2/"
+    },
+    {
+      "hanzi": "年级",
+      "pinyin": "niánjí",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "(school) year/grade",
+      "url": "https://hskboost.com/en/vocabulary/nian2-ji2/"
+    },
+    {
+      "hanzi": "您",
+      "pinyin": "nín",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "you [polite form]",
+      "url": "https://hskboost.com/en/vocabulary/nin2/"
+    },
+    {
+      "hanzi": "女",
+      "pinyin": "nǚ",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "female",
+      "url": "https://hskboost.com/en/vocabulary/nv3/"
+    },
+    {
+      "hanzi": "旁边",
+      "pinyin": "pángbiān",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "next to",
+      "url": "https://hskboost.com/en/vocabulary/pang2-bian1/"
+    },
+    {
+      "hanzi": "胖",
+      "pinyin": "pàng",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "fat",
+      "url": "https://hskboost.com/en/vocabulary/pang4/"
+    },
+    {
+      "hanzi": "跑步",
+      "pinyin": "pǎobù",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "running; jogging",
+      "url": "https://hskboost.com/en/vocabulary/pao3-bu4/"
+    },
+    {
+      "hanzi": "千",
+      "pinyin": "qiān",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "thousand",
+      "url": "https://hskboost.com/en/vocabulary/qian1-5343/"
+    },
+    {
+      "hanzi": "前",
+      "pinyin": "qián",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "in front of",
+      "url": "https://hskboost.com/en/vocabulary/qian2-524d/"
+    },
+    {
+      "hanzi": "去年",
+      "pinyin": "qùnián",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "last year",
+      "url": "https://hskboost.com/en/vocabulary/qu4-nian2/"
+    },
+    {
+      "hanzi": "裙子",
+      "pinyin": "qúnzi",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "skirt",
+      "url": "https://hskboost.com/en/vocabulary/qun2-zi5/"
+    },
+    {
+      "hanzi": "让",
+      "pinyin": "ràng",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "to let; allow",
+      "url": "https://hskboost.com/en/vocabulary/rang4/"
+    },
+    {
+      "hanzi": "上网",
+      "pinyin": "shàngwǎng",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "get on the internet",
+      "url": "https://hskboost.com/en/vocabulary/shang4-wang3/"
+    },
+    {
+      "hanzi": "少",
+      "pinyin": "shǎo",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "few",
+      "url": "https://hskboost.com/en/vocabulary/shao3/"
+    },
+    {
+      "hanzi": "身体",
+      "pinyin": "shēntǐ",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "body; health",
+      "url": "https://hskboost.com/en/vocabulary/shen1-ti3/"
+    },
+    {
+      "hanzi": "生病",
+      "pinyin": "shēngbìng",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "ill; sick; unwell",
+      "url": "https://hskboost.com/en/vocabulary/sheng1-bing4/"
+    },
+    {
+      "hanzi": "生日",
+      "pinyin": "shēngrì",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "birthday",
+      "url": "https://hskboost.com/en/vocabulary/sheng1-ri4/"
+    },
+    {
+      "hanzi": "时候",
+      "pinyin": "shíhou",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "[duration of] time",
+      "url": "https://hskboost.com/en/vocabulary/shi2-hou5/"
+    },
+    {
+      "hanzi": "时间",
+      "pinyin": "shíjiān",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "time",
+      "url": "https://hskboost.com/en/vocabulary/shi2-jian1/"
+    },
+    {
+      "hanzi": "事情",
+      "pinyin": "shìqing",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "matter; affair; thing",
+      "url": "https://hskboost.com/en/vocabulary/shi4-qing5/"
+    },
+    {
+      "hanzi": "瘦",
+      "pinyin": "shòu",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "thin",
+      "url": "https://hskboost.com/en/vocabulary/shou4-7626/"
+    },
+    {
+      "hanzi": "舒服",
+      "pinyin": "shūfu",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "comfortable",
+      "url": "https://hskboost.com/en/vocabulary/shu1-fu5/"
+    },
+    {
+      "hanzi": "水果",
+      "pinyin": "shuǐguǒ",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "fruit",
+      "url": "https://hskboost.com/en/vocabulary/shui3-guo3/"
+    },
+    {
+      "hanzi": "送",
+      "pinyin": "sòng",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "to give as a present; to deliver; to see someone off",
+      "url": "https://hskboost.com/en/vocabulary/song4/"
+    },
+    {
+      "hanzi": "岁",
+      "pinyin": "suì",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "year (of crop harvests)",
+      "url": "https://hskboost.com/en/vocabulary/sui4-5c81/"
+    },
+    {
+      "hanzi": "所以",
+      "pinyin": "suǒyǐ",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "therefore",
+      "url": "https://hskboost.com/en/vocabulary/suo3-yi3/"
+    },
+    {
+      "hanzi": "它",
+      "pinyin": "tā",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "it",
+      "url": "https://hskboost.com/en/vocabulary/ta1-5b83/"
+    },
+    {
+      "hanzi": "太",
+      "pinyin": "tài",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "very",
+      "url": "https://hskboost.com/en/vocabulary/tai4/"
+    },
+    {
+      "hanzi": "太阳",
+      "pinyin": "tàiyáng",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "sun",
+      "url": "https://hskboost.com/en/vocabulary/tai4-yang2/"
+    },
+    {
+      "hanzi": "疼",
+      "pinyin": "téng",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "pain",
+      "url": "https://hskboost.com/en/vocabulary/teng2-75bc/"
+    },
+    {
+      "hanzi": "踢足球",
+      "pinyin": "tī zú qiú",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "play football",
+      "url": "https://hskboost.com/en/vocabulary/ti1-zu2-qiu2/"
+    },
+    {
+      "hanzi": "跳舞",
+      "pinyin": "tiàowǔ",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "to dance",
+      "url": "https://hskboost.com/en/vocabulary/tiao4-wu3/"
+    },
+    {
+      "hanzi": "听",
+      "pinyin": "tīng",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "to listen; hear",
+      "url": "https://hskboost.com/en/vocabulary/ting1/"
+    },
+    {
+      "hanzi": "外面",
+      "pinyin": "wàimiàn",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "outside",
+      "url": "https://hskboost.com/en/vocabulary/wai4-mian4/"
+    },
+    {
+      "hanzi": "完",
+      "pinyin": "wán",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "to finish; to use up",
+      "url": "https://hskboost.com/en/vocabulary/wan2-5b8c/"
+    },
+    {
+      "hanzi": "喂",
+      "pinyin": "wèi",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "hello",
+      "url": "https://hskboost.com/en/vocabulary/wei4-5582/"
+    },
+    {
+      "hanzi": "为什么",
+      "pinyin": "wèi shénme",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "why?",
+      "url": "https://hskboost.com/en/vocabulary/wei4-shen2-me5/"
+    },
+    {
+      "hanzi": "问",
+      "pinyin": "wèn",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "to ask",
+      "url": "https://hskboost.com/en/vocabulary/wen4/"
+    },
+    {
+      "hanzi": "问题",
+      "pinyin": "wèntí",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "problem",
+      "url": "https://hskboost.com/en/vocabulary/wen4-ti2/"
+    },
+    {
+      "hanzi": "西瓜",
+      "pinyin": "xīguā",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "watermelon",
+      "url": "https://hskboost.com/en/vocabulary/xi1-gua1/"
+    },
+    {
+      "hanzi": "洗澡",
+      "pinyin": "xǐzǎo",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "have a shower; bath",
+      "url": "https://hskboost.com/en/vocabulary/xi3-zao3/"
+    },
+    {
+      "hanzi": "下",
+      "pinyin": "xià",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "down; below",
+      "url": "https://hskboost.com/en/vocabulary/xia4-4e0b/"
+    },
+    {
+      "hanzi": "下雪",
+      "pinyin": "xià xuě",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "snow",
+      "url": "https://hskboost.com/en/vocabulary/xia4-xue3/"
+    },
+    {
+      "hanzi": "先生",
+      "pinyin": "xiānsheng",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "Mr; Sir",
+      "url": "https://hskboost.com/en/vocabulary/xian1-sheng5/"
+    },
+    {
+      "hanzi": "想",
+      "pinyin": "xiǎng",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "to want; to think",
+      "url": "https://hskboost.com/en/vocabulary/xiang3-60f3/"
+    },
+    {
+      "hanzi": "小姐",
+      "pinyin": "xiǎojiě",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "Miss; young lady",
+      "url": "https://hskboost.com/en/vocabulary/xiao3-jie3/"
+    },
+    {
+      "hanzi": "小时",
+      "pinyin": "xiǎoshí",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "hour",
+      "url": "https://hskboost.com/en/vocabulary/xiao3-shi2/"
+    },
+    {
+      "hanzi": "笑",
+      "pinyin": "xiào",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "to laugh; smile",
+      "url": "https://hskboost.com/en/vocabulary/xiao4/"
+    },
+    {
+      "hanzi": "些",
+      "pinyin": "xiē",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "some",
+      "url": "https://hskboost.com/en/vocabulary/xie1-4e9b/"
+    },
+    {
+      "hanzi": "鞋",
+      "pinyin": "xié",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "shoe",
+      "url": "https://hskboost.com/en/vocabulary/xie2-978b/"
+    },
+    {
+      "hanzi": "写",
+      "pinyin": "xiě",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "to write",
+      "url": "https://hskboost.com/en/vocabulary/xie3-5199/"
+    },
+    {
+      "hanzi": "新",
+      "pinyin": "xīn",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "new",
+      "url": "https://hskboost.com/en/vocabulary/xin1-65b0/"
+    },
+    {
+      "hanzi": "休息",
+      "pinyin": "xiūxi",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "to rest",
+      "url": "https://hskboost.com/en/vocabulary/xiu1-xi5/"
+    },
+    {
+      "hanzi": "药",
+      "pinyin": "yào",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "medicine",
+      "url": "https://hskboost.com/en/vocabulary/yao4-836f/"
+    },
+    {
+      "hanzi": "爷爷",
+      "pinyin": "yéye",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "grandfather [father's father]",
+      "url": "https://hskboost.com/en/vocabulary/ye2-ye5/"
+    },
+    {
+      "hanzi": "衣服",
+      "pinyin": "yīfu",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "clothes",
+      "url": "https://hskboost.com/en/vocabulary/yi1-fu5/"
+    },
+    {
+      "hanzi": "一起",
+      "pinyin": "yī qǐ",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "together",
+      "url": "https://hskboost.com/en/vocabulary/yi1-qi3/"
+    },
+    {
+      "hanzi": "意思",
+      "pinyin": "yìsi",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "meaning",
+      "url": "https://hskboost.com/en/vocabulary/yi4-si5/"
+    },
+    {
+      "hanzi": "因为",
+      "pinyin": "yīnwèi",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "because",
+      "url": "https://hskboost.com/en/vocabulary/yin1-wei4/"
+    },
+    {
+      "hanzi": "游泳",
+      "pinyin": "yóuyǒng",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "swimming",
+      "url": "https://hskboost.com/en/vocabulary/you2-yong3/"
+    },
+    {
+      "hanzi": "右",
+      "pinyin": "yòu",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "right",
+      "url": "https://hskboost.com/en/vocabulary/you4-53f3/"
+    },
+    {
+      "hanzi": "雨伞",
+      "pinyin": "yǔ sǎn",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "umbrella",
+      "url": "https://hskboost.com/en/vocabulary/yu3-san3/"
+    },
+    {
+      "hanzi": "远",
+      "pinyin": "yuǎn",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "far",
+      "url": "https://hskboost.com/en/vocabulary/yuan3/"
+    },
+    {
+      "hanzi": "月亮",
+      "pinyin": "yuèliang",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "moon",
+      "url": "https://hskboost.com/en/vocabulary/yue4-liang5/"
+    },
+    {
+      "hanzi": "运动",
+      "pinyin": "yùndòng",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "sport",
+      "url": "https://hskboost.com/en/vocabulary/yun4-dong4/"
+    },
+    {
+      "hanzi": "再",
+      "pinyin": "zài",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "again",
+      "url": "https://hskboost.com/en/vocabulary/zai4-518d/"
+    },
+    {
+      "hanzi": "着急",
+      "pinyin": "zháojí",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "anxious",
+      "url": "https://hskboost.com/en/vocabulary/zhao2-ji2/"
+    },
+    {
+      "hanzi": "找",
+      "pinyin": "zhǎo",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "to find; to look for",
+      "url": "https://hskboost.com/en/vocabulary/zhao3/"
+    },
+    {
+      "hanzi": "知道",
+      "pinyin": "zhīdào",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "know; realise; be aware of",
+      "url": "https://hskboost.com/en/vocabulary/zhi1-dao4/"
+    },
+    {
+      "hanzi": "中午",
+      "pinyin": "zhōngwǔ",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "midday",
+      "url": "https://hskboost.com/en/vocabulary/zhong1-wu3/"
+    },
+    {
+      "hanzi": "自己",
+      "pinyin": "zìjǐ",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "self; oneself",
+      "url": "https://hskboost.com/en/vocabulary/zi4-ji3/"
+    },
+    {
+      "hanzi": "自行车",
+      "pinyin": "zìxíngchē",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "bicycle",
+      "url": "https://hskboost.com/en/vocabulary/zi4-xing2-che1/"
+    },
+    {
+      "hanzi": "走",
+      "pinyin": "zǒu",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "go; walk",
+      "url": "https://hskboost.com/en/vocabulary/zou3/"
+    },
+    {
+      "hanzi": "最",
+      "pinyin": "zuì",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "most",
+      "url": "https://hskboost.com/en/vocabulary/zui4-6700/"
+    },
+    {
+      "hanzi": "左",
+      "pinyin": "zuǒ",
+      "level": "3",
+      "pos": "",
+      "meaning_en": "left",
+      "url": "https://hskboost.com/en/vocabulary/zuo3/"
+    },
+    {
+      "hanzi": "阿姨",
+      "pinyin": "āyí",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "auntie [mother's younger sister]",
+      "url": "https://hskboost.com/en/vocabulary/a1-yi2/"
+    },
+    {
+      "hanzi": "啊",
+      "pinyin": "a",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "ah",
+      "url": "https://hskboost.com/en/vocabulary/a5/"
+    },
+    {
+      "hanzi": "矮",
+      "pinyin": "ǎi",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "short [height]",
+      "url": "https://hskboost.com/en/vocabulary/ai3/"
+    },
+    {
+      "hanzi": "安静",
+      "pinyin": "ānjìng",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "to be quiet",
+      "url": "https://hskboost.com/en/vocabulary/an1-jing4/"
+    },
+    {
+      "hanzi": "安全",
+      "pinyin": "ānquán",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "safe; security",
+      "url": "https://hskboost.com/en/vocabulary/an1-quan2/"
+    },
+    {
+      "hanzi": "爸爸",
+      "pinyin": "bàba",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "father",
+      "url": "https://hskboost.com/en/vocabulary/ba4-ba5/"
+    },
+    {
+      "hanzi": "白",
+      "pinyin": "bái",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "white",
+      "url": "https://hskboost.com/en/vocabulary/bai2/"
+    },
+    {
+      "hanzi": "搬",
+      "pinyin": "bān",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "to move",
+      "url": "https://hskboost.com/en/vocabulary/ban1-642c/"
+    },
+    {
+      "hanzi": "半",
+      "pinyin": "bàn",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "half",
+      "url": "https://hskboost.com/en/vocabulary/ban4-534a/"
+    },
+    {
+      "hanzi": "办法",
+      "pinyin": "bànfǎ",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "way; method; solution",
+      "url": "https://hskboost.com/en/vocabulary/ban4-fa3/"
+    },
+    {
+      "hanzi": "帮助",
+      "pinyin": "bāngzhù",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "to help",
+      "url": "https://hskboost.com/en/vocabulary/bang1-zhu4/"
+    },
+    {
+      "hanzi": "饱",
+      "pinyin": "bǎo",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "full up; eaten to one’s satisfaction",
+      "url": "https://hskboost.com/en/vocabulary/bao3-9971/"
+    },
+    {
+      "hanzi": "报纸",
+      "pinyin": "bàozhǐ",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "newspaper",
+      "url": "https://hskboost.com/en/vocabulary/bao4-zhi3/"
+    },
+    {
+      "hanzi": "北方",
+      "pinyin": "běifāng",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "the north",
+      "url": "https://hskboost.com/en/vocabulary/bei3-fang1/"
+    },
+    {
+      "hanzi": "北京",
+      "pinyin": "běi jīng",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "Beijing",
+      "url": "https://hskboost.com/en/vocabulary/bei3-jing1/"
+    },
+    {
+      "hanzi": "被",
+      "pinyin": "bèi",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "quilt; by (somebody/something)",
+      "url": "https://hskboost.com/en/vocabulary/bei4-88ab/"
+    },
+    {
+      "hanzi": "本",
+      "pinyin": "běn",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "root; [measure word for books]",
+      "url": "https://hskboost.com/en/vocabulary/ben3-672c/"
+    },
+    {
+      "hanzi": "鼻子",
+      "pinyin": "bízi",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "nose",
+      "url": "https://hskboost.com/en/vocabulary/bi2-zi5/"
+    },
+    {
+      "hanzi": "比",
+      "pinyin": "bǐ",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "to compare",
+      "url": "https://hskboost.com/en/vocabulary/bi3-6bd4/"
+    },
+    {
+      "hanzi": "比赛",
+      "pinyin": "bǐsài",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "competition; match",
+      "url": "https://hskboost.com/en/vocabulary/bi3-sai4/"
+    },
+    {
+      "hanzi": "必须",
+      "pinyin": "bìxū",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "must",
+      "url": "https://hskboost.com/en/vocabulary/bi4-xu1-5fc5-987b/"
+    },
+    {
+      "hanzi": "毕业",
+      "pinyin": "bìyè",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "graduate",
+      "url": "https://hskboost.com/en/vocabulary/bi4-ye4/"
+    },
+    {
+      "hanzi": "变化",
+      "pinyin": "biànhuà",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "change",
+      "url": "https://hskboost.com/en/vocabulary/bian4-hua4/"
+    },
+    {
+      "hanzi": "表演",
+      "pinyin": "biǎoyǎn",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "performance",
+      "url": "https://hskboost.com/en/vocabulary/biao3-yan3/"
+    },
+    {
+      "hanzi": "别",
+      "pinyin": "bié",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "separate",
+      "url": "https://hskboost.com/en/vocabulary/bie2-522b/"
+    },
+    {
+      "hanzi": "别人",
+      "pinyin": "biérén",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "other people",
+      "url": "https://hskboost.com/en/vocabulary/bie2-ren2/"
+    },
+    {
+      "hanzi": "冰激凌",
+      "pinyin": "bīngjīlíng",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "ice cream",
+      "url": "https://hskboost.com/en/vocabulary/bing1-ji1-ling2/"
+    },
+    {
+      "hanzi": "冰箱",
+      "pinyin": "bīngxiāng",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "fridge",
+      "url": "https://hskboost.com/en/vocabulary/bing1-xiang1/"
+    },
+    {
+      "hanzi": "饼干",
+      "pinyin": "bǐnggān",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "cookie; biscuit",
+      "url": "https://hskboost.com/en/vocabulary/bing3-gan1/"
+    },
+    {
+      "hanzi": "不但……而且……",
+      "pinyin": "bú dàn … ér qiě …",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "not only... but also",
+      "url": "https://hskboost.com/en/vocabulary/bu2-dan4-er2-qie3/"
+    },
+    {
+      "hanzi": "猜",
+      "pinyin": "cāi",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "guess",
+      "url": "https://hskboost.com/en/vocabulary/cai1/"
+    },
+    {
+      "hanzi": "参观",
+      "pinyin": "cānguān",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "to visit (a place; a museum; etc.)",
+      "url": "https://hskboost.com/en/vocabulary/can1-guan1/"
+    },
+    {
+      "hanzi": "参加",
+      "pinyin": "cānjiā",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "to take part",
+      "url": "https://hskboost.com/en/vocabulary/can1-jia1/"
+    },
+    {
+      "hanzi": "草地",
+      "pinyin": "cǎodì",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "lawn",
+      "url": "https://hskboost.com/en/vocabulary/cao3-di4/"
+    },
+    {
+      "hanzi": "层",
+      "pinyin": "céng",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "storey",
+      "url": "https://hskboost.com/en/vocabulary/ceng2-5c42/"
+    },
+    {
+      "hanzi": "尝",
+      "pinyin": "cháng",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "taste",
+      "url": "https://hskboost.com/en/vocabulary/chang2-5c1d/"
+    },
+    {
+      "hanzi": "长城",
+      "pinyin": "Cháng chéng",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "The Great Wall",
+      "url": "https://hskboost.com/en/vocabulary/chang2-cheng2/"
+    },
+    {
+      "hanzi": "超市",
+      "pinyin": "chāoshì",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "supermarket",
+      "url": "https://hskboost.com/en/vocabulary/chao1-shi4/"
+    },
+    {
+      "hanzi": "成绩",
+      "pinyin": "chéngjì",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "results; marks; achievement",
+      "url": "https://hskboost.com/en/vocabulary/cheng2-ji4/"
+    },
+    {
+      "hanzi": "虫子",
+      "pinyin": "chóngzi",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "insect",
+      "url": "https://hskboost.com/en/vocabulary/chong2-zi5/"
+    },
+    {
+      "hanzi": "出发",
+      "pinyin": "chūfā",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "set off; depart",
+      "url": "https://hskboost.com/en/vocabulary/chu1-fa1/"
+    },
+    {
+      "hanzi": "初中",
+      "pinyin": "chūzhōng",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "lower middle-school",
+      "url": "https://hskboost.com/en/vocabulary/chu1-zhong1-521d-4e2d/"
+    },
+    {
+      "hanzi": "除了",
+      "pinyin": "chúle",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "apart from; except for",
+      "url": "https://hskboost.com/en/vocabulary/chu2-le5/"
+    },
+    {
+      "hanzi": "窗户",
+      "pinyin": "chuānghu",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "window",
+      "url": "https://hskboost.com/en/vocabulary/chuang1-hu5/"
+    },
+    {
+      "hanzi": "床",
+      "pinyin": "chuáng",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "bed",
+      "url": "https://hskboost.com/en/vocabulary/chuang2/"
+    },
+    {
+      "hanzi": "春季",
+      "pinyin": "chūn jì",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "spring time",
+      "url": "https://hskboost.com/en/vocabulary/chun1-ji4/"
+    },
+    {
+      "hanzi": "词典",
+      "pinyin": "cídiǎn",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "dictionary",
+      "url": "https://hskboost.com/en/vocabulary/ci2-dian3-8bcd-5178/"
+    },
+    {
+      "hanzi": "聪明",
+      "pinyin": "cōng ming",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "clever; intelligent",
+      "url": "https://hskboost.com/en/vocabulary/cong1-ming5/"
+    },
+    {
+      "hanzi": "从",
+      "pinyin": "cóng",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "from; follow; comply with",
+      "url": "https://hskboost.com/en/vocabulary/cong2-4ece/"
+    },
+    {
+      "hanzi": "错",
+      "pinyin": "cuò",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "wrong",
+      "url": "https://hskboost.com/en/vocabulary/cuo4/"
+    },
+    {
+      "hanzi": "打扰",
+      "pinyin": "dǎrǎo",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "disturb",
+      "url": "https://hskboost.com/en/vocabulary/da3-rao3/"
+    },
+    {
+      "hanzi": "打扫",
+      "pinyin": "dǎsǎo",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "to clean",
+      "url": "https://hskboost.com/en/vocabulary/da3-sao3/"
+    },
+    {
+      "hanzi": "打算",
+      "pinyin": "dǎsuàn",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "plan; intention",
+      "url": "https://hskboost.com/en/vocabulary/da3-suan4/"
+    },
+    {
+      "hanzi": "打针",
+      "pinyin": "dǎzhēn",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "give/have an injection",
+      "url": "https://hskboost.com/en/vocabulary/da3-zhen1/"
+    },
+    {
+      "hanzi": "大概",
+      "pinyin": "dàgài",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "probably; maybe",
+      "url": "https://hskboost.com/en/vocabulary/da4-gai4/"
+    },
+    {
+      "hanzi": "大海",
+      "pinyin": "dà hǎi",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "ocean",
+      "url": "https://hskboost.com/en/vocabulary/da4-hai3/"
+    },
+    {
+      "hanzi": "大家",
+      "pinyin": "dàjiā",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "everybody",
+      "url": "https://hskboost.com/en/vocabulary/da4-jia1/"
+    },
+    {
+      "hanzi": "大象",
+      "pinyin": "dàxiàng",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "elephant",
+      "url": "https://hskboost.com/en/vocabulary/da4-xiang4/"
+    },
+    {
+      "hanzi": "带",
+      "pinyin": "dài",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "carry",
+      "url": "https://hskboost.com/en/vocabulary/dai4-5e26/"
+    },
+    {
+      "hanzi": "戴",
+      "pinyin": "dài",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "to wear (accessories)",
+      "url": "https://hskboost.com/en/vocabulary/dai4-6234/"
+    },
+    {
+      "hanzi": "担心",
+      "pinyin": "dānxīn",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "worry",
+      "url": "https://hskboost.com/en/vocabulary/dan1-xin1/"
+    },
+    {
+      "hanzi": "到处",
+      "pinyin": "dàochù",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "everywhere",
+      "url": "https://hskboost.com/en/vocabulary/dao4-chu4/"
+    },
+    {
+      "hanzi": "地",
+      "pinyin": "de",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "ground",
+      "url": "https://hskboost.com/en/vocabulary/de5-5730/"
+    },
+    {
+      "hanzi": "等",
+      "pinyin": "děng",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "wait",
+      "url": "https://hskboost.com/en/vocabulary/deng3-7b49/"
+    },
+    {
+      "hanzi": "地铁",
+      "pinyin": "dìtiě",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "underground train; tube; metro",
+      "url": "https://hskboost.com/en/vocabulary/di4-tie3/"
+    },
+    {
+      "hanzi": "地图",
+      "pinyin": "dìtú",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "map",
+      "url": "https://hskboost.com/en/vocabulary/di4-tu2/"
+    },
+    {
+      "hanzi": "地址",
+      "pinyin": "dìzhǐ",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "address",
+      "url": "https://hskboost.com/en/vocabulary/di4-zhi3/"
+    },
+    {
+      "hanzi": "电灯",
+      "pinyin": "diàn dēng",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "electric light",
+      "url": "https://hskboost.com/en/vocabulary/dian4-deng1/"
+    },
+    {
+      "hanzi": "电梯",
+      "pinyin": "diàntī",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "lift; elevator",
+      "url": "https://hskboost.com/en/vocabulary/dian4-ti1/"
+    },
+    {
+      "hanzi": "电子邮件",
+      "pinyin": "diàn zǐ yóu jiàn",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "email",
+      "url": "https://hskboost.com/en/vocabulary/dian4-zi3-you2-jian4/"
+    },
+    {
+      "hanzi": "东",
+      "pinyin": "dōng",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "east",
+      "url": "https://hskboost.com/en/vocabulary/dong1-4e1c/"
+    },
+    {
+      "hanzi": "冬",
+      "pinyin": "dōng",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "winter",
+      "url": "https://hskboost.com/en/vocabulary/dong1-51ac/"
+    },
+    {
+      "hanzi": "肚子",
+      "pinyin": "dùzi",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "belly",
+      "url": "https://hskboost.com/en/vocabulary/du4-zi5/"
+    },
+    {
+      "hanzi": "短",
+      "pinyin": "duǎn",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "short",
+      "url": "https://hskboost.com/en/vocabulary/duan3/"
+    },
+    {
+      "hanzi": "锻炼",
+      "pinyin": "duànliàn",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "to engage in physical exercise",
+      "url": "https://hskboost.com/en/vocabulary/duan4-lian4/"
+    },
+    {
+      "hanzi": "对",
+      "pinyin": "duì",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "correct; right",
+      "url": "https://hskboost.com/en/vocabulary/dui4-5bf9/"
+    },
+    {
+      "hanzi": "多么",
+      "pinyin": "duōme",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "how ...",
+      "url": "https://hskboost.com/en/vocabulary/duo1-me5/"
+    },
+    {
+      "hanzi": "儿子",
+      "pinyin": "érzi",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "son",
+      "url": "https://hskboost.com/en/vocabulary/er2-zi5/"
+    },
+    {
+      "hanzi": "发烧",
+      "pinyin": "fāshāo",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "fever; have a fever",
+      "url": "https://hskboost.com/en/vocabulary/fa1-shao1/"
+    },
+    {
+      "hanzi": "方便",
+      "pinyin": "fāngbiàn",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "convenient",
+      "url": "https://hskboost.com/en/vocabulary/fang1-bian4/"
+    },
+    {
+      "hanzi": "放",
+      "pinyin": "fàng",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "to put; set free",
+      "url": "https://hskboost.com/en/vocabulary/fang4/"
+    },
+    {
+      "hanzi": "放假",
+      "pinyin": "fàngjià",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "start holiday",
+      "url": "https://hskboost.com/en/vocabulary/fang4-jia4/"
+    },
+    {
+      "hanzi": "非常",
+      "pinyin": "fēicháng",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "extremely",
+      "url": "https://hskboost.com/en/vocabulary/fei1-chang2/"
+    },
+    {
+      "hanzi": "服务员",
+      "pinyin": "fú wù yuán",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "waiter/waitress; attendant",
+      "url": "https://hskboost.com/en/vocabulary/fu2-wu4-yuan2/"
+    },
+    {
+      "hanzi": "附近",
+      "pinyin": "fùjìn",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "nearby",
+      "url": "https://hskboost.com/en/vocabulary/fu4-jin4/"
+    },
+    {
+      "hanzi": "复习",
+      "pinyin": "fùxí",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "revise",
+      "url": "https://hskboost.com/en/vocabulary/fu4-xi2/"
+    },
+    {
+      "hanzi": "干净",
+      "pinyin": "gānjìng",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "clean",
+      "url": "https://hskboost.com/en/vocabulary/gan1-jing4/"
+    },
+    {
+      "hanzi": "敢",
+      "pinyin": "gǎn",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "dare to",
+      "url": "https://hskboost.com/en/vocabulary/gan3-6562/"
+    },
+    {
+      "hanzi": "感兴趣",
+      "pinyin": "gǎn xìngqù",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "to be interested (in)",
+      "url": "https://hskboost.com/en/vocabulary/gan3-xing4-qu4/"
+    },
+    {
+      "hanzi": "刚才",
+      "pinyin": "gāngcái",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "just now",
+      "url": "https://hskboost.com/en/vocabulary/gang1-cai2/"
+    },
+    {
+      "hanzi": "告诉",
+      "pinyin": "gàosu",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "to tell",
+      "url": "https://hskboost.com/en/vocabulary/gao4-su5/"
+    },
+    {
+      "hanzi": "更",
+      "pinyin": "gèng",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "even more",
+      "url": "https://hskboost.com/en/vocabulary/geng4/"
+    },
+    {
+      "hanzi": "功夫",
+      "pinyin": "gōngfu",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "labour; ability; kung fu",
+      "url": "https://hskboost.com/en/vocabulary/gong1-fu5-529f-592b/"
+    },
+    {
+      "hanzi": "公斤",
+      "pinyin": "gōngjīn",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "kilogram",
+      "url": "https://hskboost.com/en/vocabulary/gong1-jin1/"
+    },
+    {
+      "hanzi": "公里",
+      "pinyin": "gōnglǐ",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "kilometre",
+      "url": "https://hskboost.com/en/vocabulary/gong1-li3/"
+    },
+    {
+      "hanzi": "公园",
+      "pinyin": "gōngyuán",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "park",
+      "url": "https://hskboost.com/en/vocabulary/gong1-yuan2-516c-56ed/"
+    },
+    {
+      "hanzi": "工作",
+      "pinyin": "gōngzuò",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "job; work",
+      "url": "https://hskboost.com/en/vocabulary/gong1-zuo4/"
+    },
+    {
+      "hanzi": "够",
+      "pinyin": "gòu",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "enough",
+      "url": "https://hskboost.com/en/vocabulary/gou4/"
+    },
+    {
+      "hanzi": "挂",
+      "pinyin": "guà",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "hang up",
+      "url": "https://hskboost.com/en/vocabulary/gua4/"
+    },
+    {
+      "hanzi": "关于",
+      "pinyin": "guānyú",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "about",
+      "url": "https://hskboost.com/en/vocabulary/guan1-yu2/"
+    },
+    {
+      "hanzi": "贵",
+      "pinyin": "guì",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "expensive",
+      "url": "https://hskboost.com/en/vocabulary/gui4-8d35/"
+    },
+    {
+      "hanzi": "国家",
+      "pinyin": "guójiā",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "country",
+      "url": "https://hskboost.com/en/vocabulary/guo2-jia1/"
+    },
+    {
+      "hanzi": "哈",
+      "pinyin": "hā",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "ha",
+      "url": "https://hskboost.com/en/vocabulary/ha1/"
+    },
+    {
+      "hanzi": "还是",
+      "pinyin": "hái shì",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "...or...? [in a question]",
+      "url": "https://hskboost.com/en/vocabulary/hai2-shi4/"
+    },
+    {
+      "hanzi": "孩子",
+      "pinyin": "háizi",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "child; children",
+      "url": "https://hskboost.com/en/vocabulary/hai2-zi5/"
+    },
+    {
+      "hanzi": "害怕",
+      "pinyin": "hàipà",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "afraid",
+      "url": "https://hskboost.com/en/vocabulary/hai4-pa4/"
+    },
+    {
+      "hanzi": "寒假",
+      "pinyin": "hánjià",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "winter holiday",
+      "url": "https://hskboost.com/en/vocabulary/han2-jia4/"
+    },
+    {
+      "hanzi": "好像",
+      "pinyin": "hǎoxiàng",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "to seem",
+      "url": "https://hskboost.com/en/vocabulary/hao3-xiang4/"
+    },
+    {
+      "hanzi": "号码",
+      "pinyin": "hàomǎ",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "number",
+      "url": "https://hskboost.com/en/vocabulary/hao4-ma3/"
+    },
+    {
+      "hanzi": "合适",
+      "pinyin": "héshì",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "suitable",
+      "url": "https://hskboost.com/en/vocabulary/he2-shi4/"
+    },
+    {
+      "hanzi": "盒子",
+      "pinyin": "hézi",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "small box",
+      "url": "https://hskboost.com/en/vocabulary/he2-zi5/"
+    },
+    {
+      "hanzi": "蝴蝶",
+      "pinyin": "húdié",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "butterfly",
+      "url": "https://hskboost.com/en/vocabulary/hu2-die2/"
+    },
+    {
+      "hanzi": "护士",
+      "pinyin": "hùshi",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "nurse",
+      "url": "https://hskboost.com/en/vocabulary/hu4-shi5/"
+    },
+    {
+      "hanzi": "互相",
+      "pinyin": "hùxiāng",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "each other",
+      "url": "https://hskboost.com/en/vocabulary/hu4-xiang1/"
+    },
+    {
+      "hanzi": "花",
+      "pinyin": "huā",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "spend",
+      "url": "https://hskboost.com/en/vocabulary/hua1-82b1/"
+    },
+    {
+      "hanzi": "换",
+      "pinyin": "huàn",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "to change (to another one)",
+      "url": "https://hskboost.com/en/vocabulary/huan4-6362/"
+    },
+    {
+      "hanzi": "火车",
+      "pinyin": "huǒchē",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "train",
+      "url": "https://hskboost.com/en/vocabulary/huo3-che1/"
+    },
+    {
+      "hanzi": "或者",
+      "pinyin": "huòzhě",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "perhaps",
+      "url": "https://hskboost.com/en/vocabulary/huo4-zhe3/"
+    },
+    {
+      "hanzi": "极",
+      "pinyin": "jí",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "extreme",
+      "url": "https://hskboost.com/en/vocabulary/ji2-6781/"
+    },
+    {
+      "hanzi": "记得",
+      "pinyin": "jìde",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "to remember",
+      "url": "https://hskboost.com/en/vocabulary/ji4-de5/"
+    },
+    {
+      "hanzi": "既……又……",
+      "pinyin": "jì…yòu…",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "both ... and ...",
+      "url": "https://hskboost.com/en/vocabulary/ji4-you4/"
+    },
+    {
+      "hanzi": "加",
+      "pinyin": "jiā",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "add",
+      "url": "https://hskboost.com/en/vocabulary/jia1-52a0/"
+    },
+    {
+      "hanzi": "坚持",
+      "pinyin": "jiānchí",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "to persevere with",
+      "url": "https://hskboost.com/en/vocabulary/jian1-chi2/"
+    },
+    {
+      "hanzi": "减",
+      "pinyin": "jiǎn",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "to lower",
+      "url": "https://hskboost.com/en/vocabulary/jian3-51cf/"
+    },
+    {
+      "hanzi": "健康",
+      "pinyin": "jiànkāng",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "healthy; health",
+      "url": "https://hskboost.com/en/vocabulary/jian4-kang1/"
+    },
+    {
+      "hanzi": "见面",
+      "pinyin": "jiànmiàn",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "to meet",
+      "url": "https://hskboost.com/en/vocabulary/jian4-mian4/"
+    },
+    {
+      "hanzi": "将来",
+      "pinyin": "jiānglái",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "in the future; future",
+      "url": "https://hskboost.com/en/vocabulary/jiang1-lai2/"
+    },
+    {
+      "hanzi": "讲",
+      "pinyin": "jiǎng",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "speak",
+      "url": "https://hskboost.com/en/vocabulary/jiang3-8bb2/"
+    },
+    {
+      "hanzi": "教",
+      "pinyin": "jiāo",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "to teach",
+      "url": "https://hskboost.com/en/vocabulary/jiao1-6559/"
+    },
+    {
+      "hanzi": "接",
+      "pinyin": "jiē",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "connect",
+      "url": "https://hskboost.com/en/vocabulary/jie1-63a5/"
+    },
+    {
+      "hanzi": "节目",
+      "pinyin": "jiémù",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "programme",
+      "url": "https://hskboost.com/en/vocabulary/jie2-mu4/"
+    },
+    {
+      "hanzi": "节日",
+      "pinyin": "jiérì",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "festival",
+      "url": "https://hskboost.com/en/vocabulary/jie2-ri4/"
+    },
+    {
+      "hanzi": "借",
+      "pinyin": "jiè",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "to lend",
+      "url": "https://hskboost.com/en/vocabulary/jie4-501f/"
+    },
+    {
+      "hanzi": "介绍",
+      "pinyin": "jièshào",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "introduce",
+      "url": "https://hskboost.com/en/vocabulary/jie4-shao4/"
+    },
+    {
+      "hanzi": "紧张",
+      "pinyin": "jǐnzhāng",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "nervous; anxious",
+      "url": "https://hskboost.com/en/vocabulary/jin3-zhang1/"
+    },
+    {
+      "hanzi": "经常",
+      "pinyin": "jīngcháng",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "often; regularly",
+      "url": "https://hskboost.com/en/vocabulary/jing1-chang2/"
+    },
+    {
+      "hanzi": "警察",
+      "pinyin": "jǐngchá",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "police",
+      "url": "https://hskboost.com/en/vocabulary/jing3-cha2/"
+    },
+    {
+      "hanzi": "旧",
+      "pinyin": "jiù",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "old; former",
+      "url": "https://hskboost.com/en/vocabulary/jiu4-65e7/"
+    },
+    {
+      "hanzi": "句子",
+      "pinyin": "jùzi",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "sentence",
+      "url": "https://hskboost.com/en/vocabulary/ju4-zi5/"
+    },
+    {
+      "hanzi": "决定",
+      "pinyin": "juédìng",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "decide",
+      "url": "https://hskboost.com/en/vocabulary/jue2-ding4/"
+    },
+    {
+      "hanzi": "开会",
+      "pinyin": "kāihuì",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "have a meeting",
+      "url": "https://hskboost.com/en/vocabulary/kai1-hui4/"
+    },
+    {
+      "hanzi": "开始",
+      "pinyin": "kāishǐ",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "to begin",
+      "url": "https://hskboost.com/en/vocabulary/kai1-shi3/"
+    },
+    {
+      "hanzi": "考试",
+      "pinyin": "kǎoshì",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "examination",
+      "url": "https://hskboost.com/en/vocabulary/kao3-shi4/"
+    },
+    {
+      "hanzi": "烤鸭",
+      "pinyin": "kǎo yā",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "roast duck",
+      "url": "https://hskboost.com/en/vocabulary/kao3-ya1/"
+    },
+    {
+      "hanzi": "渴",
+      "pinyin": "kě",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "thirsty",
+      "url": "https://hskboost.com/en/vocabulary/ke3-6e34/"
+    },
+    {
+      "hanzi": "可能",
+      "pinyin": "kěnéng",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "perhaps; possibly",
+      "url": "https://hskboost.com/en/vocabulary/ke3-neng2/"
+    },
+    {
+      "hanzi": "刻",
+      "pinyin": "kè",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "quarter (of an hour); to carve",
+      "url": "https://hskboost.com/en/vocabulary/ke4-523b/"
+    },
+    {
+      "hanzi": "空调",
+      "pinyin": "kōngtiáo",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "air-conditioning",
+      "url": "https://hskboost.com/en/vocabulary/kong1-tiao2/"
+    },
+    {
+      "hanzi": "筷子",
+      "pinyin": "kuàizi",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "chopsticks",
+      "url": "https://hskboost.com/en/vocabulary/kuai4-zi5/"
+    },
+    {
+      "hanzi": "辣",
+      "pinyin": "là",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "spicy",
+      "url": "https://hskboost.com/en/vocabulary/la4-8fa3/"
+    },
+    {
+      "hanzi": "来得及",
+      "pinyin": "láidejí",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "there's still time",
+      "url": "https://hskboost.com/en/vocabulary/lai2-de5-ji2/"
+    },
+    {
+      "hanzi": "老",
+      "pinyin": "lǎo",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "old; aged",
+      "url": "https://hskboost.com/en/vocabulary/lao3/"
+    },
+    {
+      "hanzi": "梨",
+      "pinyin": "lí",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "pear",
+      "url": "https://hskboost.com/en/vocabulary/li2-68a8/"
+    },
+    {
+      "hanzi": "离",
+      "pinyin": "lí",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "to be distant from; to leave",
+      "url": "https://hskboost.com/en/vocabulary/li2-79bb/"
+    },
+    {
+      "hanzi": "离开",
+      "pinyin": "líkāi",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "leave",
+      "url": "https://hskboost.com/en/vocabulary/li2-kai1/"
+    },
+    {
+      "hanzi": "礼貌",
+      "pinyin": "lǐmào",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "courtesy; politeness",
+      "url": "https://hskboost.com/en/vocabulary/li3-mao4/"
+    },
+    {
+      "hanzi": "厉害",
+      "pinyin": "lìhai",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "difficult to deal with",
+      "url": "https://hskboost.com/en/vocabulary/li4-hai5/"
+    },
+    {
+      "hanzi": "俩",
+      "pinyin": "liǎ",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "two; both (people)",
+      "url": "https://hskboost.com/en/vocabulary/lia3/"
+    },
+    {
+      "hanzi": "联系",
+      "pinyin": "liánxì",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "to make contact",
+      "url": "https://hskboost.com/en/vocabulary/lian2-xi4/"
+    },
+    {
+      "hanzi": "脸",
+      "pinyin": "liǎn",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "face",
+      "url": "https://hskboost.com/en/vocabulary/lian3/"
+    },
+    {
+      "hanzi": "练习",
+      "pinyin": "liànxí",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "to practise",
+      "url": "https://hskboost.com/en/vocabulary/lian4-xi2/"
+    },
+    {
+      "hanzi": "凉快",
+      "pinyin": "liángkuai",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "cool",
+      "url": "https://hskboost.com/en/vocabulary/liang2-kuai5/"
+    },
+    {
+      "hanzi": "辆",
+      "pinyin": "liàng",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "[measure word for vehicles]",
+      "url": "https://hskboost.com/en/vocabulary/liang4-8f86/"
+    },
+    {
+      "hanzi": "聊天儿",
+      "pinyin": "liáo tiān er",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "to chat [erhua variant of 聊天]",
+      "url": "https://hskboost.com/en/vocabulary/liao2-tian1-er5/"
+    },
+    {
+      "hanzi": "邻居",
+      "pinyin": "línjū",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "neighbour",
+      "url": "https://hskboost.com/en/vocabulary/lin2-ju1/"
+    },
+    {
+      "hanzi": "另外",
+      "pinyin": "lìngwài",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "another",
+      "url": "https://hskboost.com/en/vocabulary/ling4-wai4/"
+    },
+    {
+      "hanzi": "流汗",
+      "pinyin": "liú hàn",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "to sweat",
+      "url": "https://hskboost.com/en/vocabulary/liu2-han4/"
+    },
+    {
+      "hanzi": "楼",
+      "pinyin": "lóu",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "multi-storied building",
+      "url": "https://hskboost.com/en/vocabulary/lou2/"
+    },
+    {
+      "hanzi": "旅游",
+      "pinyin": "lǚyóu",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "tourism",
+      "url": "https://hskboost.com/en/vocabulary/lv3-you2/"
+    },
+    {
+      "hanzi": "马虎",
+      "pinyin": "mǎhu",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "careless",
+      "url": "https://hskboost.com/en/vocabulary/ma3-hu5/"
+    },
+    {
+      "hanzi": "马上",
+      "pinyin": "mǎshàng",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "immediately",
+      "url": "https://hskboost.com/en/vocabulary/ma3-shang4/"
+    },
+    {
+      "hanzi": "门口",
+      "pinyin": "ménkǒu",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "door way",
+      "url": "https://hskboost.com/en/vocabulary/men2-kou3/"
+    },
+    {
+      "hanzi": "迷路",
+      "pinyin": "mílù",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "lose the way; get lost",
+      "url": "https://hskboost.com/en/vocabulary/mi2-lu4/"
+    },
+    {
+      "hanzi": "明白",
+      "pinyin": "míngbai",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "to understand",
+      "url": "https://hskboost.com/en/vocabulary/ming2-bai5/"
+    },
+    {
+      "hanzi": "名字",
+      "pinyin": "míng zì",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "given name",
+      "url": "https://hskboost.com/en/vocabulary/ming2-zi4/"
+    },
+    {
+      "hanzi": "南",
+      "pinyin": "nán",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "south",
+      "url": "https://hskboost.com/en/vocabulary/nan2-5357/"
+    },
+    {
+      "hanzi": "难过",
+      "pinyin": "nánguò",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "have a hard time",
+      "url": "https://hskboost.com/en/vocabulary/nan2-guo4/"
+    },
+    {
+      "hanzi": "年轻",
+      "pinyin": "niánqīng",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "young",
+      "url": "https://hskboost.com/en/vocabulary/nian2-qing1/"
+    },
+    {
+      "hanzi": "努力",
+      "pinyin": "nǔlì",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "hardworking",
+      "url": "https://hskboost.com/en/vocabulary/nu3-li4/"
+    },
+    {
+      "hanzi": "暖和",
+      "pinyin": "nuǎnhuo",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "warm",
+      "url": "https://hskboost.com/en/vocabulary/nuan3-huo5/"
+    },
+    {
+      "hanzi": "女儿",
+      "pinyin": "nǚ’ér",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "daughter",
+      "url": "https://hskboost.com/en/vocabulary/nv3-er2/"
+    },
+    {
+      "hanzi": "爬山",
+      "pinyin": "pá shān",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "to climb hills/mountains",
+      "url": "https://hskboost.com/en/vocabulary/pa2-shan1/"
+    },
+    {
+      "hanzi": "排队",
+      "pinyin": "páiduì",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "queue up; line up",
+      "url": "https://hskboost.com/en/vocabulary/pai2-dui4/"
+    },
+    {
+      "hanzi": "排球",
+      "pinyin": "páiqiú",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "volleyball",
+      "url": "https://hskboost.com/en/vocabulary/pai2-qiu2/"
+    },
+    {
+      "hanzi": "盘子",
+      "pinyin": "pánzi",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "tray",
+      "url": "https://hskboost.com/en/vocabulary/pan2-zi5/"
+    },
+    {
+      "hanzi": "便宜",
+      "pinyin": "piányi",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "cheap",
+      "url": "https://hskboost.com/en/vocabulary/pian2-yi5/"
+    },
+    {
+      "hanzi": "乒乓球",
+      "pinyin": "pīngpāngqiú",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "table tennis; ping-pong",
+      "url": "https://hskboost.com/en/vocabulary/ping1-pang1-qiu2/"
+    },
+    {
+      "hanzi": "破",
+      "pinyin": "pò",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "break",
+      "url": "https://hskboost.com/en/vocabulary/po4/"
+    },
+    {
+      "hanzi": "葡萄",
+      "pinyin": "pútao",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "grapes",
+      "url": "https://hskboost.com/en/vocabulary/pu2-tao5/"
+    },
+    {
+      "hanzi": "奇怪",
+      "pinyin": "qíguài",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "strange",
+      "url": "https://hskboost.com/en/vocabulary/qi2-guai4/"
+    },
+    {
+      "hanzi": "骑马",
+      "pinyin": "qí mǎ",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "horse-riding",
+      "url": "https://hskboost.com/en/vocabulary/qi2-ma3/"
+    },
+    {
+      "hanzi": "其他",
+      "pinyin": "qítā",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "other",
+      "url": "https://hskboost.com/en/vocabulary/qi2-ta1/"
+    },
+    {
+      "hanzi": "起来",
+      "pinyin": "qǐlái",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "stand up; sit up; rise to one's feet",
+      "url": "https://hskboost.com/en/vocabulary/qi3-lai2/"
+    },
+    {
+      "hanzi": "桥",
+      "pinyin": "qiáo",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "bridge",
+      "url": "https://hskboost.com/en/vocabulary/qiao2-6865/"
+    },
+    {
+      "hanzi": "巧克力",
+      "pinyin": "qiǎokèlì",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "chocolate",
+      "url": "https://hskboost.com/en/vocabulary/qiao3-ke4-li4/"
+    },
+    {
+      "hanzi": "清楚",
+      "pinyin": "qīngchu",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "clear",
+      "url": "https://hskboost.com/en/vocabulary/qing1-chu5/"
+    },
+    {
+      "hanzi": "晴",
+      "pinyin": "qíng",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "fine; sunny",
+      "url": "https://hskboost.com/en/vocabulary/qing2/"
+    },
+    {
+      "hanzi": "秋",
+      "pinyin": "qiū",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "autumn",
+      "url": "https://hskboost.com/en/vocabulary/qiu1/"
+    },
+    {
+      "hanzi": "然后",
+      "pinyin": "ránhòu",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "and then; after that",
+      "url": "https://hskboost.com/en/vocabulary/ran2-hou4/"
+    },
+    {
+      "hanzi": "认真",
+      "pinyin": "rènzhēn",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "earnest",
+      "url": "https://hskboost.com/en/vocabulary/ren4-zhen1/"
+    },
+    {
+      "hanzi": "容易",
+      "pinyin": "róngyì",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "easy",
+      "url": "https://hskboost.com/en/vocabulary/rong2-yi4/"
+    },
+    {
+      "hanzi": "如果……那么……",
+      "pinyin": "rú guǒ…nà me…",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "if ... then ...",
+      "url": "https://hskboost.com/en/vocabulary/ru2-guo3-na4-me5/"
+    },
+    {
+      "hanzi": "散步",
+      "pinyin": "sànbù",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "to go for a walk; stroll",
+      "url": "https://hskboost.com/en/vocabulary/san4-bu4-6563-6b65/"
+    },
+    {
+      "hanzi": "沙发",
+      "pinyin": "shāfā",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "sofa",
+      "url": "https://hskboost.com/en/vocabulary/sha1-fa1/"
+    },
+    {
+      "hanzi": "上班",
+      "pinyin": "shàngbān",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "start work",
+      "url": "https://hskboost.com/en/vocabulary/shang4-ban1/"
+    },
+    {
+      "hanzi": "上海",
+      "pinyin": "shàng hǎi",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "Shanghai",
+      "url": "https://hskboost.com/en/vocabulary/shang4-hai3/"
+    },
+    {
+      "hanzi": "生活",
+      "pinyin": "shēnghuó",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "life",
+      "url": "https://hskboost.com/en/vocabulary/sheng1-huo2/"
+    },
+    {
+      "hanzi": "生气",
+      "pinyin": "shēngqì",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "to get angry",
+      "url": "https://hskboost.com/en/vocabulary/sheng1-qi4/"
+    },
+    {
+      "hanzi": "声音",
+      "pinyin": "shēngyīn",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "sound",
+      "url": "https://hskboost.com/en/vocabulary/sheng1-yin1/"
+    },
+    {
+      "hanzi": "手表",
+      "pinyin": "shǒubiǎo",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "watch",
+      "url": "https://hskboost.com/en/vocabulary/shou3-biao3/"
+    },
+    {
+      "hanzi": "受不了",
+      "pinyin": "shòubuliǎo",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "cannot bear it",
+      "url": "https://hskboost.com/en/vocabulary/shou4-bu5-liao3/"
+    },
+    {
+      "hanzi": "售票员",
+      "pinyin": "shòupiàoyuán",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "ticket seller",
+      "url": "https://hskboost.com/en/vocabulary/shou4-piao4-yuan2/"
+    },
+    {
+      "hanzi": "叔叔",
+      "pinyin": "shūshu",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "uncle [father's younger brother]",
+      "url": "https://hskboost.com/en/vocabulary/shu1-shu5/"
+    },
+    {
+      "hanzi": "熟悉",
+      "pinyin": "shú xī",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "to be familiar with",
+      "url": "https://hskboost.com/en/vocabulary/shu2-xi1/"
+    },
+    {
+      "hanzi": "暑假",
+      "pinyin": "shǔjià",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "summer holiday",
+      "url": "https://hskboost.com/en/vocabulary/shu3-jia4/"
+    },
+    {
+      "hanzi": "刷牙",
+      "pinyin": "shuā yá",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "brush teeth",
+      "url": "https://hskboost.com/en/vocabulary/shua1-ya2/"
+    },
+    {
+      "hanzi": "双",
+      "pinyin": "shuāng",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "a pair of",
+      "url": "https://hskboost.com/en/vocabulary/shuang1-53cc/"
+    },
+    {
+      "hanzi": "虽然",
+      "pinyin": "suīrán",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "although",
+      "url": "https://hskboost.com/en/vocabulary/sui1-ran2/"
+    },
+    {
+      "hanzi": "孙子",
+      "pinyin": "sūnzi",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "grandson [father's family]",
+      "url": "https://hskboost.com/en/vocabulary/sun1-zi5/"
+    },
+    {
+      "hanzi": "弹钢琴",
+      "pinyin": "tán gāng qín",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "to play the piano",
+      "url": "https://hskboost.com/en/vocabulary/tan2-gang1-qin2/"
+    },
+    {
+      "hanzi": "汤",
+      "pinyin": "tāng",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "soup",
+      "url": "https://hskboost.com/en/vocabulary/tang1/"
+    },
+    {
+      "hanzi": "糖",
+      "pinyin": "táng",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "sugar",
+      "url": "https://hskboost.com/en/vocabulary/tang2-7cd6/"
+    },
+    {
+      "hanzi": "躺",
+      "pinyin": "tǎng",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "lie down",
+      "url": "https://hskboost.com/en/vocabulary/tang3-8eba/"
+    },
+    {
+      "hanzi": "桃",
+      "pinyin": "táo",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "peach",
+      "url": "https://hskboost.com/en/vocabulary/tao2-6843/"
+    },
+    {
+      "hanzi": "讨论",
+      "pinyin": "tǎolùn",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "to discuss",
+      "url": "https://hskboost.com/en/vocabulary/tao3-lun4/"
+    },
+    {
+      "hanzi": "讨厌",
+      "pinyin": "tǎoyàn",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "dislike; loathe",
+      "url": "https://hskboost.com/en/vocabulary/tao3-yan4/"
+    },
+    {
+      "hanzi": "特别",
+      "pinyin": "tèbié",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "special; especially",
+      "url": "https://hskboost.com/en/vocabulary/te4-bie2/"
+    },
+    {
+      "hanzi": "体育馆",
+      "pinyin": "tǐyùguǎn",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "sports centre; gym",
+      "url": "https://hskboost.com/en/vocabulary/ti3-yu4-guan3/"
+    },
+    {
+      "hanzi": "甜",
+      "pinyin": "tián",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "sweet",
+      "url": "https://hskboost.com/en/vocabulary/tian2-751c/"
+    },
+    {
+      "hanzi": "条",
+      "pinyin": "tiáo",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "measure word for long, narrow items",
+      "url": "https://hskboost.com/en/vocabulary/tiao2-6761/"
+    },
+    {
+      "hanzi": "听说",
+      "pinyin": "tīngshuō",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "it is said that",
+      "url": "https://hskboost.com/en/vocabulary/ting1-shuo1/"
+    },
+    {
+      "hanzi": "停",
+      "pinyin": "tíng",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "stop",
+      "url": "https://hskboost.com/en/vocabulary/ting2/"
+    },
+    {
+      "hanzi": "同意",
+      "pinyin": "tóngyì",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "to agree",
+      "url": "https://hskboost.com/en/vocabulary/tong2-yi4/"
+    },
+    {
+      "hanzi": "突然",
+      "pinyin": "tūrán",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "suddenly",
+      "url": "https://hskboost.com/en/vocabulary/tu1-ran2/"
+    },
+    {
+      "hanzi": "图书馆",
+      "pinyin": "túshūguǎn",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "library",
+      "url": "https://hskboost.com/en/vocabulary/tu2-shu1-guan3/"
+    },
+    {
+      "hanzi": "兔子",
+      "pinyin": "tùzi",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "rabbit; hare",
+      "url": "https://hskboost.com/en/vocabulary/tu4-zi5/"
+    },
+    {
+      "hanzi": "腿",
+      "pinyin": "tuǐ",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "leg",
+      "url": "https://hskboost.com/en/vocabulary/tui3/"
+    },
+    {
+      "hanzi": "脱",
+      "pinyin": "tuō",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "to escape; shed",
+      "url": "https://hskboost.com/en/vocabulary/tuo1-8131/"
+    },
+    {
+      "hanzi": "玩具",
+      "pinyin": "wánjù",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "toy",
+      "url": "https://hskboost.com/en/vocabulary/wan2-ju4/"
+    },
+    {
+      "hanzi": "万",
+      "pinyin": "wàn",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "ten thousand",
+      "url": "https://hskboost.com/en/vocabulary/wan4/"
+    },
+    {
+      "hanzi": "网球",
+      "pinyin": "wǎngqiú",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "tennis",
+      "url": "https://hskboost.com/en/vocabulary/wang3-qiu2/"
+    },
+    {
+      "hanzi": "忘记",
+      "pinyin": "wàngjì",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "forget",
+      "url": "https://hskboost.com/en/vocabulary/wang4-ji4-5fd8-8bb0/"
+    },
+    {
+      "hanzi": "危险",
+      "pinyin": "wēixiǎn",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "dangerous; danger",
+      "url": "https://hskboost.com/en/vocabulary/wei1-xian3/"
+    },
+    {
+      "hanzi": "为了",
+      "pinyin": "wèile",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "in order to",
+      "url": "https://hskboost.com/en/vocabulary/wei4-le5/"
+    },
+    {
+      "hanzi": "为什么",
+      "pinyin": "wèi shénme",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "why?",
+      "url": "https://hskboost.com/en/vocabulary/wei4-shen2-me5/"
+    },
+    {
+      "hanzi": "无论",
+      "pinyin": "wúlùn",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "no matter what or how",
+      "url": "https://hskboost.com/en/vocabulary/wu2-lun4/"
+    },
+    {
+      "hanzi": "西",
+      "pinyin": "xī",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "west",
+      "url": "https://hskboost.com/en/vocabulary/xi1-897f/"
+    },
+    {
+      "hanzi": "西红柿",
+      "pinyin": "xīhóngshì",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "tomato",
+      "url": "https://hskboost.com/en/vocabulary/xi1-hong2-shi4/"
+    },
+    {
+      "hanzi": "希望",
+      "pinyin": "xīwàng",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "hope; wish",
+      "url": "https://hskboost.com/en/vocabulary/xi1-wang4/"
+    },
+    {
+      "hanzi": "习惯",
+      "pinyin": "xíguàn",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "be used to",
+      "url": "https://hskboost.com/en/vocabulary/xi2-guan4/"
+    },
+    {
+      "hanzi": "洗手间",
+      "pinyin": "xǐshǒujiān",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "toilets; washroom",
+      "url": "https://hskboost.com/en/vocabulary/xi3-shou3-jian1/"
+    },
+    {
+      "hanzi": "夏",
+      "pinyin": "xià",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "summer",
+      "url": "https://hskboost.com/en/vocabulary/xia4-590f/"
+    },
+    {
+      "hanzi": "下雪",
+      "pinyin": "xià xuě",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "snow",
+      "url": "https://hskboost.com/en/vocabulary/xia4-xue3/"
+    },
+    {
+      "hanzi": "先",
+      "pinyin": "xiān",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "first",
+      "url": "https://hskboost.com/en/vocabulary/xian1-5148/"
+    },
+    {
+      "hanzi": "响",
+      "pinyin": "xiǎng",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "echo",
+      "url": "https://hskboost.com/en/vocabulary/xiang3-54cd/"
+    },
+    {
+      "hanzi": "向",
+      "pinyin": "xiàng",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "towards",
+      "url": "https://hskboost.com/en/vocabulary/xiang4-5411/"
+    },
+    {
+      "hanzi": "小心",
+      "pinyin": "xiǎoxīn",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "take care",
+      "url": "https://hskboost.com/en/vocabulary/xiao3-xin1/"
+    },
+    {
+      "hanzi": "校园",
+      "pinyin": "xiàoyuán",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "campus",
+      "url": "https://hskboost.com/en/vocabulary/xiao4-yuan2/"
+    },
+    {
+      "hanzi": "心情",
+      "pinyin": "xīnqíng",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "mood",
+      "url": "https://hskboost.com/en/vocabulary/xin1-qing2/"
+    },
+    {
+      "hanzi": "新闻",
+      "pinyin": "xīnwén",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "news",
+      "url": "https://hskboost.com/en/vocabulary/xin1-wen2/"
+    },
+    {
+      "hanzi": "信封",
+      "pinyin": "xìnfēng",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "envelope",
+      "url": "https://hskboost.com/en/vocabulary/xin4-feng1/"
+    },
+    {
+      "hanzi": "星星",
+      "pinyin": "xīngxing",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "star",
+      "url": "https://hskboost.com/en/vocabulary/xing1-xing5-661f-661f/"
+    },
+    {
+      "hanzi": "行",
+      "pinyin": "xíng",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "OK",
+      "url": "https://hskboost.com/en/vocabulary/xing2/"
+    },
+    {
+      "hanzi": "醒",
+      "pinyin": "xǐng",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "wake; awake",
+      "url": "https://hskboost.com/en/vocabulary/xing3/"
+    },
+    {
+      "hanzi": "幸福",
+      "pinyin": "xìngfú",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "happiness",
+      "url": "https://hskboost.com/en/vocabulary/xing4-fu2/"
+    },
+    {
+      "hanzi": "选择",
+      "pinyin": "xuǎnzé",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "choice",
+      "url": "https://hskboost.com/en/vocabulary/xuan3-ze2/"
+    },
+    {
+      "hanzi": "眼镜",
+      "pinyin": "yǎnjìng",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "(eye) glasses",
+      "url": "https://hskboost.com/en/vocabulary/yan3-jing4/"
+    },
+    {
+      "hanzi": "羊肉",
+      "pinyin": "yáng ròu",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "mutton",
+      "url": "https://hskboost.com/en/vocabulary/yang2-rou4/"
+    },
+    {
+      "hanzi": "钥匙",
+      "pinyin": "yàoshi",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "key",
+      "url": "https://hskboost.com/en/vocabulary/yao4-shi5-94a5-5319/"
+    },
+    {
+      "hanzi": "页",
+      "pinyin": "yè",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "page",
+      "url": "https://hskboost.com/en/vocabulary/ye4-9875/"
+    },
+    {
+      "hanzi": "一定",
+      "pinyin": "yídìng",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "definitely",
+      "url": "https://hskboost.com/en/vocabulary/yi2-ding4/"
+    },
+    {
+      "hanzi": "一共",
+      "pinyin": "yígòng",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "altogether",
+      "url": "https://hskboost.com/en/vocabulary/yi2-gong4/"
+    },
+    {
+      "hanzi": "一会儿",
+      "pinyin": "yí huì er",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "a short while",
+      "url": "https://hskboost.com/en/vocabulary/yi2-hui4-er5/"
+    },
+    {
+      "hanzi": "一下儿",
+      "pinyin": "yí xià er",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "once; all of a sudden; for a moment",
+      "url": "https://hskboost.com/en/vocabulary/yi2-xia4-er5/"
+    },
+    {
+      "hanzi": "一样",
+      "pinyin": "yíyàng",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "same; identical",
+      "url": "https://hskboost.com/en/vocabulary/yi2-yang4/"
+    },
+    {
+      "hanzi": "已经",
+      "pinyin": "yǐjīng",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "already",
+      "url": "https://hskboost.com/en/vocabulary/yi3-jing1/"
+    },
+    {
+      "hanzi": "以前",
+      "pinyin": "yǐqián",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "before",
+      "url": "https://hskboost.com/en/vocabulary/yi3-qian2/"
+    },
+    {
+      "hanzi": "以为",
+      "pinyin": "yǐwéi",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "think; feel; reckon",
+      "url": "https://hskboost.com/en/vocabulary/yi3-wei2/"
+    },
+    {
+      "hanzi": "一边……一边……",
+      "pinyin": "yì biān ...... yì biān ......",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "while …; at the same time …",
+      "url": "https://hskboost.com/en/vocabulary/yi4-bian1-yi4-bian1/"
+    },
+    {
+      "hanzi": "一点儿",
+      "pinyin": "yì diǎn er",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "a little",
+      "url": "https://hskboost.com/en/vocabulary/yi4-dian3-er5/"
+    },
+    {
+      "hanzi": "一起",
+      "pinyin": "yìqǐ",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "together",
+      "url": "https://hskboost.com/en/vocabulary/yi4-qi3/"
+    },
+    {
+      "hanzi": "一直",
+      "pinyin": "yìzhí",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "straight on; always",
+      "url": "https://hskboost.com/en/vocabulary/yi4-zhi2/"
+    },
+    {
+      "hanzi": "饮料",
+      "pinyin": "yǐnliào",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "drink",
+      "url": "https://hskboost.com/en/vocabulary/yin3-liao4/"
+    },
+    {
+      "hanzi": "应该",
+      "pinyin": "yīnggāi",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "should",
+      "url": "https://hskboost.com/en/vocabulary/ying1-gai1/"
+    },
+    {
+      "hanzi": "勇敢",
+      "pinyin": "yǒnggǎn",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "brave",
+      "url": "https://hskboost.com/en/vocabulary/yong3-gan3/"
+    },
+    {
+      "hanzi": "用",
+      "pinyin": "yòng",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "to use",
+      "url": "https://hskboost.com/en/vocabulary/yong4/"
+    },
+    {
+      "hanzi": "游戏",
+      "pinyin": "yóuxì",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "game",
+      "url": "https://hskboost.com/en/vocabulary/you2-xi4/"
+    },
+    {
+      "hanzi": "有名",
+      "pinyin": "yǒumíng",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "famous",
+      "url": "https://hskboost.com/en/vocabulary/you3-ming2/"
+    },
+    {
+      "hanzi": "元",
+      "pinyin": "yuán",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "yuan; Chinese currency unit",
+      "url": "https://hskboost.com/en/vocabulary/yuan2-5143/"
+    },
+    {
+      "hanzi": "圆",
+      "pinyin": "yuán",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "round",
+      "url": "https://hskboost.com/en/vocabulary/yuan2-5706/"
+    },
+    {
+      "hanzi": "越来越......",
+      "pinyin": "yuè lái yuè ……",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "more and more ...",
+      "url": "https://hskboost.com/en/vocabulary/yue4-lai2-yue4/"
+    },
+    {
+      "hanzi": "月亮",
+      "pinyin": "yuèliang",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "moon",
+      "url": "https://hskboost.com/en/vocabulary/yue4-liang5/"
+    },
+    {
+      "hanzi": "云",
+      "pinyin": "yún",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "cloud",
+      "url": "https://hskboost.com/en/vocabulary/yun2/"
+    },
+    {
+      "hanzi": "杂志",
+      "pinyin": "zázhì",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "magazine",
+      "url": "https://hskboost.com/en/vocabulary/za2-zhi4/"
+    },
+    {
+      "hanzi": "站",
+      "pinyin": "zhàn",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "stand",
+      "url": "https://hskboost.com/en/vocabulary/zhan4-7ad9/"
+    },
+    {
+      "hanzi": "张",
+      "pinyin": "zhāng",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "to open; to spread; sheet; measure word",
+      "url": "https://hskboost.com/en/vocabulary/zhang1-5f20/"
+    },
+    {
+      "hanzi": "照顾",
+      "pinyin": "zhàogù",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "to look after",
+      "url": "https://hskboost.com/en/vocabulary/zhao4-gu4/"
+    },
+    {
+      "hanzi": "照片",
+      "pinyin": "zhàopiàn",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "photograph",
+      "url": "https://hskboost.com/en/vocabulary/zhao4-pian4/"
+    },
+    {
+      "hanzi": "照相",
+      "pinyin": "zhàoxiàng",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "to take a photo",
+      "url": "https://hskboost.com/en/vocabulary/zhao4-xiang4/"
+    },
+    {
+      "hanzi": "这",
+      "pinyin": "zhè",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "this",
+      "url": "https://hskboost.com/en/vocabulary/zhe4/"
+    },
+    {
+      "hanzi": "着",
+      "pinyin": "zhe",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "‐ing",
+      "url": "https://hskboost.com/en/vocabulary/zhe5/"
+    },
+    {
+      "hanzi": "正在",
+      "pinyin": "zhèngzài",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "to be in the process of",
+      "url": "https://hskboost.com/en/vocabulary/zheng4-zai4/"
+    },
+    {
+      "hanzi": "知识",
+      "pinyin": "zhīshi",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "knowledge",
+      "url": "https://hskboost.com/en/vocabulary/zhi1-shi5/"
+    },
+    {
+      "hanzi": "只要",
+      "pinyin": "zhǐyào",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "so long as ...",
+      "url": "https://hskboost.com/en/vocabulary/zhi3-yao4/"
+    },
+    {
+      "hanzi": "中间",
+      "pinyin": "zhōngjiān",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "middle",
+      "url": "https://hskboost.com/en/vocabulary/zhong1-jian1/"
+    },
+    {
+      "hanzi": "种",
+      "pinyin": "zhǒng",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "kind",
+      "url": "https://hskboost.com/en/vocabulary/zhong3-79cd/"
+    },
+    {
+      "hanzi": "重要",
+      "pinyin": "zhòngyào",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "important",
+      "url": "https://hskboost.com/en/vocabulary/zhong4-yao4/"
+    },
+    {
+      "hanzi": "周末",
+      "pinyin": "zhōumò",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "weekend",
+      "url": "https://hskboost.com/en/vocabulary/zhou1-mo4/"
+    },
+    {
+      "hanzi": "住",
+      "pinyin": "zhù",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "to live; stay (a number of nights)",
+      "url": "https://hskboost.com/en/vocabulary/zhu4-4f4f/"
+    },
+    {
+      "hanzi": "祝贺",
+      "pinyin": "zhùhè",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "to congratulate",
+      "url": "https://hskboost.com/en/vocabulary/zhu4-he4/"
+    },
+    {
+      "hanzi": "注意",
+      "pinyin": "zhùyì",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "take note of",
+      "url": "https://hskboost.com/en/vocabulary/zhu4-yi4/"
+    },
+    {
+      "hanzi": "准备",
+      "pinyin": "zhǔnbèi",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "to prepare",
+      "url": "https://hskboost.com/en/vocabulary/zhun3-bei4/"
+    },
+    {
+      "hanzi": "准时",
+      "pinyin": "zhǔnshí",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "punctual",
+      "url": "https://hskboost.com/en/vocabulary/zhun3-shi2/"
+    },
+    {
+      "hanzi": "最近",
+      "pinyin": "zuìjìn",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "recently",
+      "url": "https://hskboost.com/en/vocabulary/zui4-jin4/"
+    },
+    {
+      "hanzi": "作业",
+      "pinyin": "zuòyè",
+      "level": "4",
+      "pos": "",
+      "meaning_en": "homework",
+      "url": "https://hskboost.com/en/vocabulary/zuo4-ye4/"
+    }
+  ]
+}

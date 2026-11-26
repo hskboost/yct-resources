@@ -1,0 +1,74 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HSKBoost//Exam Dates//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:YCT exam dates 2026–2027
+BEGIN:VEVENT
+UID:yct-2026-11-22@hskboost.com
+DTSTAMP:20261126T000000Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:YCT scheduled exam
+DESCRIPTION:Paper-based / Internet-based at a test center. Confirm local av
+ ailability with your test center.
+URL:https://hskboost.com/en/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:yct-2027-01-23@hskboost.com
+DTSTAMP:20261126T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:YCT scheduled exam
+DESCRIPTION:Paper-based. Confirm local availability with your test center.
+URL:https://hskboost.com/en/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:yct-2027-03-20@hskboost.com
+DTSTAMP:20261126T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:YCT scheduled exam
+DESCRIPTION:Paper-based / Internet-based at a test center. Confirm local av
+ ailability with your test center.
+URL:https://hskboost.com/en/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:yct-2027-05-16@hskboost.com
+DTSTAMP:20261126T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:YCT scheduled exam
+DESCRIPTION:Paper-based / Internet-based at a test center. Confirm local av
+ ailability with your test center.
+URL:https://hskboost.com/en/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:yct-2027-08-15@hskboost.com
+DTSTAMP:20261126T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:YCT scheduled exam
+DESCRIPTION:Paper-based. Confirm local availability with your test center.
+URL:https://hskboost.com/en/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:yct-2027-10-16@hskboost.com
+DTSTAMP:20261126T000000Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271017
+SUMMARY:YCT scheduled exam
+DESCRIPTION:Paper-based / Internet-based at a test center. Confirm local av
+ ailability with your test center.
+URL:https://hskboost.com/en/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:yct-2027-11-21@hskboost.com
+DTSTAMP:20261126T000000Z
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271122
+SUMMARY:YCT scheduled exam
+DESCRIPTION:Paper-based / Internet-based at a test center. Confirm local av
+ ailability with your test center.
+URL:https://hskboost.com/en/calendar/
+END:VEVENT
+END:VCALENDAR
